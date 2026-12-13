@@ -1,0 +1,108 @@
+{
+  "fit": [
+    {
+      "page": 1,
+      "scale": 1,
+      "used": 730,
+      "available": 921
+    },
+    {
+      "page": 2,
+      "scale": 1,
+      "used": 902,
+      "available": 964
+    },
+    {
+      "page": 3,
+      "scale": 1,
+      "used": 959,
+      "available": 964
+    },
+    {
+      "page": 4,
+      "scale": 1,
+      "used": 799,
+      "available": 964
+    },
+    {
+      "page": 5,
+      "scale": 1,
+      "used": 798,
+      "available": 964
+    },
+    {
+      "page": 6,
+      "scale": 1,
+      "used": 835,
+      "available": 964
+    },
+    {
+      "page": 7,
+      "scale": 1,
+      "used": 523,
+      "available": 964
+    },
+    {
+      "page": 8,
+      "scale": 1,
+      "used": 902,
+      "available": 964
+    },
+    {
+      "page": 9,
+      "scale": 1,
+      "used": 878,
+      "available": 964
+    },
+    {
+      "page": 10,
+      "scale": 1,
+      "used": 832,
+      "available": 964
+    },
+    {
+      "page": 11,
+      "scale": 1,
+      "used": 673,
+      "available": 964
+    },
+    {
+      "page": 12,
+      "scale": 1,
+      "used": 864,
+      "available": 964
+    },
+    {
+      "page": 13,
+      "scale": 1,
+      "used": 472,
+      "available": 964
+    },
+    {
+      "page": 14,
+      "scale": 1,
+      "used": 872,
+      "available": 964
+    },
+    {
+      "page": 15,
+      "scale": 1,
+      "used": 612,
+      "available": 964
+    }
+  ],
+  "graphCount": 16,
+  "projectNames": [
+    "聚宠导购 Agent 质量评测与回归验证平台",
+    "聚宠商品与私域咨询 AI 数据中心",
+    "基于宠物电商场景的 Harness 框架与自进化引擎",
+    "Agent 基础设施与 AI 研发效能平台",
+    "进口宠粮多轮导购与渠道交易协同 Agent",
+    "宠物品牌自媒体运营与内容创作 Agent",
+    "聚宠商品知识与多模态素材 RAG 管控中心",
+    "宠物商品直播智能切片与音视频处理 Agent",
+    "宠粮知识与分销销售考核 Agent",
+    "基于宠物导购对话的专属模型微调工程",
+    "宠物电商 Agent 全链路安全与风控架构方案"
+  ]
+}

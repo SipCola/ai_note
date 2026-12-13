@@ -1,0 +1,1304 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>刘伟臣｜宠物电商 AI 应用开发工程师</title><style>
+ @page{size:A4;margin:0}*{box-sizing:border-box}html,body{margin:0;padding:0;color:#2d3e4c;background:white;font-family:"Microsoft YaHei",sans-serif;font-size:9.35pt;line-height:1.50}
+ .sheet{width:210mm;height:297mm;position:relative;break-after:page;overflow:hidden;border-top:6pt solid #3a6580;background:#fff}
+ .sheet:last-child{break-after:auto}header{position:absolute;top:17pt;left:44pt;right:44pt;height:20pt;border-bottom:.5pt solid #bfd8e2;display:flex;justify-content:space-between;color:#34546a;font-size:8.8pt}
+ footer{position:absolute;bottom:17pt;left:44pt;right:44pt;height:28pt;border-top:.5pt solid #bfd8e2;padding-top:8pt;display:flex;justify-content:space-between;font-size:8pt;color:#34546a}
+ .inner{position:absolute;left:52pt;right:52pt;top:54pt;bottom:59pt;--scale:1;}
+ .inner>.fit-content{transform:scale(var(--scale));transform-origin:top left;width:calc(100% / var(--scale));}
+ h1,h2,h3,h4,p,ul,ol,figure{margin:0}p{margin:0 0 8pt;orphans:2;widows:2}h2{font-size:21pt;line-height:1.35;color:#2d3e4c}h3{font-size:14pt;line-height:1.45}h4{font-size:11pt;color:#34546a;margin:10pt 0 6pt;line-height:1.45;border-top:.55pt solid #bfd8e2;padding-top:6pt}strong,b{font-weight:700}code{font-family:inherit;font-size:inherit}ul{padding-left:12pt;margin-top:7pt}li{margin:0 0 7pt;padding-left:0}li::marker{color:#4885a4;font-size:7pt}li p{margin:0}a{color:inherit;text-decoration:none}
+ .section-heading{margin:0 0 14pt;font-size:22pt}.company-name{font-size:16pt;margin-bottom:6pt}.job{font-weight:700;color:#34546a;margin-bottom:14pt}.company-intro p{margin-bottom:8pt}
+ .responsibilities{margin:12pt 0 12pt}.responsibility{display:grid;grid-template-columns:112pt 1fr;border-top:.5pt solid #dce9ef;padding:10pt 0;gap:16pt}.responsibility-title{color:#34546a}.responsibility-title span{display:block;font-size:10pt;line-height:1.2;margin-bottom:4pt;color:#4885a4}.responsibility-title b{display:block;font-size:10.1pt}.ai-build h4{margin-top:5pt}.ai-build p{margin-bottom:0}
+ .project-kicker{display:flex;align-items:center;gap:9pt;font-size:10.5pt;font-weight:bold;color:#34546a;margin:0 0 6pt}.project-kicker b{background:#34546a;color:#fff;border-radius:3pt;padding:4pt 8pt;font-size:10pt}.project-title{font-size:19pt;margin:0 0 13pt;line-height:1.35}.diagram-caption{display:flex;align-items:center;color:#34546a;font-weight:700;font-size:9pt;gap:10pt;margin-bottom:7pt}.diagram-caption:after{content:"";height:.5pt;background:#bfd8e2;flex:1}
+ .diagram{border:.55pt solid #bfd8e2;border-radius:6pt;padding:9pt 10pt;margin:0 0 13pt;text-align:center;overflow:hidden}.diagram svg{display:block;width:100%;height:auto;max-height:145pt;margin:0 auto}.diagram svg text{font-family:"Microsoft YaHei",sans-serif}
+ .diagram.overview{border:none;padding:0;margin:8pt 0 10pt}.diagram.overview svg{max-height:385pt}.diagram.evaluation svg{max-height:145pt}.diagram.data_platform svg{max-height:140pt}.diagram.harness svg{max-height:90pt}.diagram.expert_feedback svg{max-height:95pt}.diagram.consultation svg{max-height:165pt}.diagram.governance svg{max-height:105pt}.diagram.online_failure_regression svg,.diagram.live_clip_pipeline svg,.diagram.rtc_customer_service svg{max-height:43pt}.diagram.assets svg{max-height:145pt}
+ .platform-name{font-size:13pt;color:#34546a;font-weight:700;margin-bottom:9pt}.overview-page .section-heading{margin-bottom:5pt}.overview-page p{font-size:8.8pt;line-height:1.5}.overview-page table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:8pt;line-height:1.45}.overview-page th{background:#edf5f7;color:#34546a;font-weight:700}.overview-page th,.overview-page td{text-align:left;padding:6pt 5pt;border-bottom:.5pt solid #bfd8e2;vertical-align:top}.overview-page th:first-child{width:26%}.overview-page th:nth-child(2){width:37%}.overview-page th:nth-child(3){width:37%}
+ .cover .inner{left:44pt;right:44pt;top:86pt}.hero{display:flex;justify-content:space-between;align-items:center;height:111pt;border-bottom:.5pt solid #bfd8e2;padding-bottom:29pt;position:relative}.hero:after,.education:before{content:"";position:absolute;width:30pt;height:1.3pt;left:0;bottom:-.5pt;background:#4885a4}.hero h1{font-size:38pt;line-height:1.2;margin-bottom:5pt}.role{font-size:16pt;color:#3a6580}.contact{text-align:right;font-size:11.5pt;line-height:2.4;color:#34546a;align-self:flex-start;margin-top:10pt}
+ .profile{display:grid;grid-template-columns:122pt 1fr;gap:22pt;margin-top:19pt}.profile h2,.education h2{font-size:18pt;color:#34546a}.profile h2{padding-top:3pt}.strengths{border-left:2.5pt solid #4885a4;margin-left:-22pt;padding-left:19pt;padding-right:16pt}.strengths p{font-size:13.2pt;font-weight:700;line-height:1.6;margin:0;padding:15pt 0 13pt;border-bottom:.5pt solid #d7e7ed}.strengths p:last-child{border-bottom:none}.voice{margin-top:24pt;font-size:11.5pt;line-height:1.7}.voice p{margin-bottom:13pt}.education{position:relative;display:grid;grid-template-columns:122pt 1fr;gap:22pt;border-top:.5pt solid #bfd8e2;border-bottom:.5pt solid #d7e7ed;padding:24pt 0 29pt;margin-top:37pt}.education:before{top:-.5pt;bottom:auto}.education h3{font-size:20pt;margin-bottom:10pt}.education p{font-size:11pt;color:#34546a;margin:0}
+ @media print{body{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+ </style></head><body><section class="sheet cover"><header><b>刘伟臣</b><span>个人介绍</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="hero"><div><h1>刘伟臣</h1><div class="role">AI 应用开发工程师</div></div><div class="contact">17681172386<br>17681172386@163.com</div></div><div class="profile"><h2>自我评价</h2><div><div class="strengths"><p>毕业2年，业务、运营、产品全懂</p><p>前端、服务端、运维全懂</p><p>精通Agent技术架构 &amp; Ai团队管理</p></div><div class="voice"><p>老板要是想带着公司做 AI 转型，我们一起奋斗</p><p>啥都懂点，喜欢跟产品、运营坐一块儿聊业务</p><p>不对老板说不行，只给方案一二三</p></div></div></div><div class="education"><h2>教育经历</h2><div><h3>南京林业大学</h3><p>数字媒体　｜　本科　｜　2024 届</p></div></div></div></div><footer><span>AI 应用开发工程师</span><span>01</span></footer></section>
+<section class="sheet career"><header><b>刘伟臣</b><span>公司经历</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><h2 class="section-heading">公司经历</h2><h3 class="company-name">杭州聚宠科技发展有限公司｜进口宠粮代理与电商分销</h3><div class="job">全栈开发 → AI 应用开发　｜　2024.08 至今</div><div class="company-intro"><p>公司主营进口高端猫狗粮及宠物用品，合作品牌包括爱肯拿、渴望、K9、巅峰，围绕宠粮及猫砂、玩具、服饰等品类开展代理与电商分销。业务以 B 端分销供货为主，面向宠物店、猫舍、犬舍、猫咖及狗咖等客户提供批量拿货与代发支持；京东、淘宝承接散客与搜索流量，官网通过搜索和留资沉淀客户，由销售跟进并转入私域，社群与快团团承接分销拿货、团购和复购，客户通过私有销售后台下单。按平台零售、门店分销和私域会员／团购管理渠道价格与素材版本。</p>
+<p>全栈开发阶段负责商品、SKU、包装版本、渠道素材和价格授权相关接口，维护业务数据并参与运营后台联调。转向 AI 应用开发后，围绕进口宠粮咨询、分销拿货和运营找素材等高频需求，负责整体架构、核心链路和上线验证，将商品知识库、导购辅助、素材检索与评测串联起来。</p>
+</div><div class="responsibilities"><div class="responsibility"><div class="responsibility-title"><span>01</span><b>AI 应用架构<br>与技术选型</b></div><div>围绕门店分销、私域导购和内容协作拆分知识检索、工具执行与业务编排。将商品、规格和可供库存查询封装为可复用工具，通过 MCP 统一接入 Agent；将平台零售价、门店分销价、私域会员价与团购价的授权边界纳入方案，明确调用权限、超时与失败回退。</div></div><div class="responsibility"><div class="responsibility-title"><span>02</span><b>商品知识治理<br>与 RAG 检索</b></div><div>统一进口宠粮品牌、配方成分、适用犬猫、喂食量、保质期与批次说明，以及商品规格、包装版本和咨询记录的关联方式。以品牌、SKU 和版本约束检索范围，结合语义召回与重排处理模糊问法；遇到同品牌不同配方、规格或新旧包装，先确认具体商品，再引用对应资料。</div></div><div class="responsibility"><div class="responsibility-title"><span>03</span><b>导购 Agent<br>与多模态应用</b></div><div>将客户身份与渠道需求澄清、商品筛选、规格比较和库存确认串成多轮咨询流程，支持门店拿货与散客选购两类沟通口径。用 LangGraph 编排内容生成与人工审稿，按商品编号关联包装图、直播切片和字幕时间戳，帮助导购查找商品依据；下单衔接既有销售后台，资料不足或权限不明时转人工。</div></div><div class="responsibility"><div class="responsibility-title"><span>04</span><b>Agent 自动化评测<br>与监控中台</b></div><div>面向宠粮咨询、分销拿货、工具调用和购物车状态设计自动化回归体系，关注配方与规格串答、旧包装误用和渠道报价越权。使用 Python 状态快照与 Mock 数据库做确定性断言，由分级 LLM 裁判判断开放式回复；通过可重置沙箱、双层报告和单例 Trace 定位失败，接入 CI/CD 合入门禁，并将线上典型失败样本回补到评测集。</div></div><div class="responsibility"><div class="responsibility-title"><span>05</span><b>模型优化<br>与工程化交付</b></div><div>将商品事实准确性、工具参数和话术风格纳入独立评测项，沉淀配方混淆、库存变化、防伪与退换货资料缺失等回归用例。经人工复核积累 SFT/DPO 样本，比较模型在门店分销与私域零售场景下的准确性、首字延迟和调用成本，为模型选型和发布提供依据。</div></div></div><div class="ai-build"><h4>AI 体系建设</h4><p>围绕“商品知识与咨询数据 → 导购辅助与素材检索 → 人工反馈与发布评测”建设 AI 体系，承担架构和主要链路开发。以数据中台连接 RAG 实时语音客服、多模态素材中心、导购考核、直播切片和内容运营，完成话术微调与客服接入；通过 Agent 评测中台、MCP 共享服务和 Harness 运行时统一支撑应用迭代。</p>
+</div></div></div><footer><span>AI 应用开发工程师</span><span>02</span></footer></section>
+<section class="sheet overview-page"><header><b>刘伟臣</b><span>项目关系总览</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><h2 class="section-heading">项目关系总览</h2><div class="platform-name">宠物电商 AI 导购与内容运营平台</div><p>面向门店分销与私域零售，平台覆盖进口宠粮咨询、商品导购、素材检索与内容复用；订单由既有销售后台完成，商品和价格按 SKU、包装版本、客户身份及渠道授权。项目十一横向补充 Agent 安全与风控，覆盖身份验签、租户隔离、工具权限、人工审批和运行审计。</p>
+<figure class="diagram overview" data-diagram="overview"><svg width="530pt" height="457pt"
+ viewBox="0.00 0.00 530.00 457.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(11.52 445.52)">
+<title>overview</title>
+<polygon fill="#ffffff" stroke="none" points="-11.52,11.52 -11.52,-445.52 518.8,-445.52 518.8,11.52 -11.52,11.52"/>
+<g id="clust1" class="cluster">
+<title>cluster_overview</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="0,0 0,-434 507.28,-434 507.28,0 0,0"/>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_top</title>
+<polygon fill="#f2f8f9" stroke="#bfd8e2" points="0,-366 0,-434 507.28,-434 507.28,-366 0,-366"/>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_base</title>
+<polygon fill="#f2f8f9" stroke="#bfd8e2" points="0,-62 0,-129 507.28,-129 507.28,-62 0,-62"/>
+</g>
+<!-- p06&#45;&gt;p07 -->
+<g id="edge1" class="edge">
+<title>p06&#45;&gt;p07</title>
+<path fill="none" stroke="#3a6580" d="M74,-370.67C74,-370.67 74,-321.19 74,-321.19"/>
+<polygon fill="#3a6580" stroke="#3a6580" points="76.28,-321.19 74,-314.69 71.73,-321.19 76.28,-321.19"/>
+<text xml:space="preserve" text-anchor="middle" x="62" y="-348.33" font-family="Microsoft YaHei" font-size="8.00" fill="#34546a">商品图文</text>
+</g>
+<!-- p08&#45;&gt;p07 -->
+<g id="edge2" class="edge">
+<title>p08&#45;&gt;p07</title>
+<path fill="none" stroke="#3a6580" d="M191.66,-394C176.11,-394 163.75,-394 163.75,-394 163.75,-394 163.75,-294 163.75,-294 163.75,-294 150.49,-294 150.49,-294"/>
+<polygon fill="#3a6580" stroke="#3a6580" points="150.49,-291.73 143.99,-294 150.49,-296.28 150.49,-291.73"/>
+<text xml:space="preserve" text-anchor="middle" x="151.75" y="-353.72" font-family="Microsoft YaHei" font-size="8.00" fill="#34546a">直播视频</text>
+</g>
+<!-- p08&#45;&gt;p02 -->
+<g id="edge3" class="edge">
+<title>p08&#45;&gt;p02</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M233,-370.67C233,-370.67 233,-321.19 233,-321.19"/>
+<polygon fill="#4885a4" stroke="#4885a4" points="235.28,-321.19 233,-314.69 230.73,-321.19 235.28,-321.19"/>
+<text xml:space="preserve" text-anchor="middle" x="218.22" y="-348.33" font-family="Microsoft YaHei" font-size="8.00" fill="#34546a">ASR 转写</text>
+</g>
+<!-- p07&#45;&gt;p02 -->
+<g id="edge5" class="edge">
+<title>p07&#45;&gt;p02</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M142.89,-274C142.89,-274 176.78,-274 176.78,-274"/>
+<polygon fill="#4885a4" stroke="#4885a4" points="176.78,-276.28 183.28,-274 176.78,-271.73 176.78,-276.28"/>
+<text xml:space="preserve" text-anchor="middle" x="153.84" y="-276.4" font-family="Microsoft YaHei" font-size="8.00" fill="#34546a">素材</text>
+</g>
+<!-- p07&#45;&gt;p05 -->
+<g id="edge8" class="edge">
+<title>p07&#45;&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M74,-254.86C74,-237.18 74,-218 74,-218 74,-218 397.57,-218 397.57,-218 397.57,-218 397.57,-246.85 397.57,-246.85"/>
+<polygon fill="#3a6580" stroke="#3a6580" points="395.3,-246.85 397.57,-253.35 399.85,-246.85 395.3,-246.85"/>
+<text xml:space="preserve" text-anchor="middle" x="216.78" y="-220.4" font-family="Microsoft YaHei" font-size="8.00" fill="#34546a">多模态素材</text>
+</g>
+<!-- p02&#45;&gt;p09 -->
+<g id="edge4" class="edge">
+<title>p02&#45;&gt;p09</title>
+<path fill="none" stroke="#3a6580" d="M274,-313.14C274,-330.82 274,-350 274,-350 274,-350 433.5,-350 433.5,-350 433.5,-350 433.5,-362.7 433.5,-362.7"/>
+<polygon fill="#3a6580" stroke="#3a6580" points="431.23,-362.7 433.5,-369.2 435.78,-362.7 431.23,-362.7"/>
+<text xml:space="preserve" text-anchor="middle" x="329.67" y="-352.4" font-family="Microsoft YaHei" font-size="8.00" fill="#34546a">业务知识</text>
+</g>
+<!-- p02&#45;&gt;p05 -->
+<g id="edge6" class="edge">
+<title>p02&#45;&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M322.32,-274C322.32,-274 356.7,-274 356.7,-274"/>
+<polygon fill="#3a6580" stroke="#3a6580" points="356.7,-276.28 363.2,-274 356.7,-271.73 356.7,-276.28"/>
+</g>
+<!-- p02&#45;&gt;p10 -->
+<g id="edge9" class="edge">
+<title>p02&#45;&gt;p10</title>
+<path fill="none" stroke="#3a6580" d="M253.5,-254.81C253.5,-254.81 253.5,-204.71 253.5,-204.71"/>
+<polygon fill="#3a6580" stroke="#3a6580" points="255.78,-204.71 253.5,-198.21 251.23,-204.71 255.78,-204.71"/>
+<text xml:space="preserve" text-anchor="middle" x="241.5" y="-232.16" font-family="Microsoft YaHei" font-size="8.00" fill="#34546a">训练语料</text>
+</g>
+<!-- p05&#45;&gt;p02 -->
+<g id="edge7" class="edge">
+<title>p05&#45;&gt;p02</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M364.68,-294C364.68,-294 330.3,-294 330.3,-294"/>
+<polygon fill="#4885a4" stroke="#4885a4" points="330.3,-291.73 323.8,-294 330.3,-296.28 330.3,-291.73"/>
+</g>
+<!-- p05&#45;&gt;p03 -->
+<g id="edge11" class="edge">
+<title>p05&#45;&gt;p03</title>
+<path fill="none" stroke="#2d3e4c" stroke-width="1.65" d="M462.52,-255.04C462.52,-255.04 462.52,-129.79 462.52,-129.79"/>
+<polygon fill="#2d3e4c" stroke="#2d3e4c" stroke-width="1.65" points="464.8,-129.79 462.52,-123.29 460.25,-129.79 464.8,-129.79"/>
+<text xml:space="preserve" text-anchor="middle" x="444.52" y="-194.81" font-family="Microsoft YaHei" font-size="8.00" fill="#2d3e4c">咨询架构升级</text>
+</g>
+<!-- p10&#45;&gt;p05 -->
+<g id="edge10" class="edge">
+<title>p10&#45;&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M315.25,-174C366.16,-174 430.05,-174 430.05,-174 430.05,-174 430.05,-246.8 430.05,-246.8"/>
+<polygon fill="#3a6580" stroke="#3a6580" points="427.78,-246.8 430.05,-253.3 432.33,-246.8 427.78,-246.8"/>
+<text xml:space="preserve" text-anchor="middle" x="397.05" y="-176.4" font-family="Microsoft YaHei" font-size="8.00" fill="#34546a">微调模型</text>
+</g>
+<!-- p04&#45;&gt;p01 -->
+<g id="edge12" class="edge">
+<title>p04&#45;&gt;p01</title>
+<path fill="none" stroke="#3a6580" d="M74,-120.68C74,-120.68 74,-144.1 74,-144.1"/>
+<polygon fill="#3a6580" stroke="#3a6580" points="71.73,-144.1 74,-150.6 76.28,-144.1 71.73,-144.1"/>
+<text xml:space="preserve" text-anchor="middle" x="53.56" y="-134.79" font-family="Microsoft YaHei" font-size="8.00" fill="#34546a">L4 质量层联动</text>
+</g>
+<!-- p06 -->
+<g id="node1" class="node">
+<title>p06</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="136,-417 12,-417 12,-371 136,-371 136,-417"/>
+<text xml:space="preserve" text-anchor="middle" x="74" y="-397" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">06 自媒体内容运营</text>
+<text xml:space="preserve" text-anchor="middle" x="74" y="-385" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">LangGraph</text>
+</g>
+<!-- p08 -->
+<g id="node2" class="node">
+<title>p08</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="315,-417 192,-417 192,-371 315,-371 315,-417"/>
+<text xml:space="preserve" text-anchor="middle" x="253.5" y="-397" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">08 直播切片</text>
+<text xml:space="preserve" text-anchor="middle" x="253.5" y="-385" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">音视频处理</text>
+</g>
+<!-- p09 -->
+<g id="node3" class="node">
+<title>p09</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="495,-417 372,-417 372,-371 495,-371 495,-417"/>
+<text xml:space="preserve" text-anchor="middle" x="433.5" y="-397" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">09 销售考核 Agent</text>
+<text xml:space="preserve" text-anchor="middle" x="433.5" y="-385" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">导购培训与考核</text>
+</g>
+<!-- p07 -->
+<g id="node4" class="node">
+<title>p07</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="142.4,-312.8 5.6,-312.8 5.6,-255.2 142.4,-255.2 142.4,-312.8"/>
+<text xml:space="preserve" text-anchor="middle" x="74" y="-293" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">07 素材中心</text>
+<text xml:space="preserve" text-anchor="middle" x="74" y="-281" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">知识管理平台</text>
+<text xml:space="preserve" text-anchor="middle" x="74" y="-269" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">商品 ID · 责任人 · 维护人</text>
+</g>
+<!-- p02 -->
+<g id="node5" class="node">
+<title>p02</title>
+<polygon fill="#ddebf0" stroke="#bfd8e2" points="321.9,-312.8 185.1,-312.8 185.1,-255.2 321.9,-255.2 321.9,-312.8"/>
+<text xml:space="preserve" text-anchor="middle" x="253.5" y="-287" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">02 数据中台</text>
+<text xml:space="preserve" text-anchor="middle" x="253.5" y="-275" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">清洗 · 脱敏 · 审核</text>
+</g>
+<!-- p05 -->
+<g id="node6" class="node">
+<title>p05</title>
+<polygon fill="#ddebf0" stroke="#bfd8e2" points="501.9,-312.8 365.1,-312.8 365.1,-255.2 501.9,-255.2 501.9,-312.8"/>
+<text xml:space="preserve" text-anchor="middle" x="433.5" y="-287" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">05 AI 客服</text>
+<text xml:space="preserve" text-anchor="middle" x="433.5" y="-275" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">门店分销与私域咨询</text>
+</g>
+<!-- p01 -->
+<g id="node7" class="node">
+<title>p01</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="136,-195.5 12,-195.5 12,-152.5 136,-152.5 136,-195.5"/>
+<text xml:space="preserve" text-anchor="middle" x="74" y="-177" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">01 评测中心</text>
+<text xml:space="preserve" text-anchor="middle" x="74" y="-165" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">自动化回归 · 运行监控</text>
+</g>
+<!-- p10 -->
+<g id="node8" class="node">
+<title>p10</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="315,-196.5 192,-196.5 192,-151.5 315,-151.5 315,-196.5"/>
+<text xml:space="preserve" text-anchor="middle" x="253.5" y="-177" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">10 模型微调</text>
+<text xml:space="preserve" text-anchor="middle" x="253.5" y="-165" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">优化业务表达风格</text>
+</g>
+<!-- p04 -->
+<g id="node9" class="node">
+<title>p04</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="280,-120.48 12,-120.48 12,-71.52 280,-71.52 280,-120.48"/>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-99" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">04 统一治理网关与 AI 研发效能</text>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-87" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">AI Infra · AI 研发流程与效能提升</text>
+</g>
+<!-- p03 -->
+<g id="node10" class="node">
+<title>p03</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="495,-120.48 337,-120.48 337,-71.52 495,-71.52 495,-120.48"/>
+<text xml:space="preserve" text-anchor="middle" x="416" y="-99" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">03 Harness 底座</text>
+<text xml:space="preserve" text-anchor="middle" x="416" y="-87" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">Agent Loop</text>
+</g>
+<!-- p11 -->
+<g id="node11" class="node">
+<title>p11</title>
+<polygon fill="#f2f8f9" stroke="#bfd8e2" points="491.1,-45.84 15.9,-45.84 15.9,-14.16 491.1,-14.16 491.1,-45.84"/>
+<text xml:space="preserve" text-anchor="middle" x="253.5" y="-32.7" font-family="Microsoft YaHei" font-size="9.00" fill="#2d3e4c">11 Agent 全链路安全与风控｜横向控制层</text>
+<text xml:space="preserve" text-anchor="middle" x="253.5" y="-21.9" font-family="Microsoft YaHei" font-size="9.00" fill="#2d3e4c">身份/租户隔离 · 风险策略 · Tool/MCP + HITL · 沙箱/审计</text>
+</g>
+<!-- rag_label -->
+<g id="node12" class="node">
+<title>rag_label</title>
+<polygon fill="#ffffff" stroke="#ffffff" points="365.1,-329.2 321.9,-329.2 321.9,-314.8 365.1,-314.8 365.1,-329.2"/>
+<text xml:space="preserve" text-anchor="middle" x="343.5" y="-319.9" font-family="Microsoft YaHei" font-size="7.00" fill="#34546a">RAG 知识</text>
+</g>
+<!-- sample_label -->
+<g id="node13" class="node">
+<title>sample_label</title>
+<polygon fill="#ffffff" stroke="#ffffff" points="365.1,-253.2 321.9,-253.2 321.9,-238.8 365.1,-238.8 365.1,-253.2"/>
+<text xml:space="preserve" text-anchor="middle" x="343.5" y="-243.9" font-family="Microsoft YaHei" font-size="7.00" fill="#34546a">咨询样本</text>
+</g>
+</g>
+</svg>
+</figure><p>实线/粗线表示能力流/架构升级，蓝虚线箭头表示反馈，浅蓝横条表示项目十一的横向安全控制。</p>
+<table>
+<thead>
+<tr>
+<th>输入</th>
+<th>处理</th>
+<th>下游用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>门店分销、私域零售与团购咨询对话</td>
+<td>02 数据中台清洗、脱敏和审核</td>
+<td>05 商品咨询、09 导购考核、10 模型微调</td>
+</tr>
+<tr>
+<td>宠粮包装图、商品资料、渠道素材与直播回放</td>
+<td>06 内容生成、08 直播切片 → 07 知识与素材中心</td>
+<td>05 按 SKU 和素材版本返回图文与视频依据</td>
+</tr>
+<tr>
+<td>05 咨询中的工具调用和纠偏样本</td>
+<td>03 Harness 执行与纠偏、01 自动化评测与监控中台</td>
+<td>04 治理平台控制模型路由、执行权限与发布质量</td>
+</tr>
+<tr>
+<td>02 审核后的训练语料</td>
+<td>10 专属模型微调</td>
+<td>05 接入微调模型，知识由 RAG 独立提供</td>
+</tr>
+<tr>
+<td>Agent 身份、检索与工具执行链路</td>
+<td>11 全链路安全与风控方案</td>
+<td>01 安全回归评测、03 Harness、04 治理网关、05 商品咨询</td>
+</tr>
+</tbody></table>
+</div></div><footer><span>AI 应用开发工程师</span><span>03</span></footer></section>
+<section class="sheet project-page project-1"><header><b>刘伟臣</b><span>项目一</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>01</b><span>项目一</span></div><h2 class="project-title">聚宠导购 Agent 质量评测与回归验证平台</h2><div class="diagram-caption">项目流程图</div><figure class="diagram evaluation" data-diagram="evaluation"><svg width="507pt" height="149pt" viewBox="0.00 0.00 507.00 149.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 133.2)">
+<title>evaluation</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-133.2 490.67,-133.2 490.67,15.84 -15.84,15.84"></polygon>
+<!-- p05 -->
+<g id="node1" class="node">
+<title>p05</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="198.58,-117.36 130.23,-117.36 130.23,-81.36 198.58,-81.36 198.58,-117.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="164.41" y="-96.06" font-family="Microsoft YaHei" font-size="10.981186680848507" fill="#2d3e4c">05 商品咨询</text>
+</g>
+<!-- p01 -->
+<g id="node5" class="node focus">
+<title>p01</title>
+<polygon fill="#34546a" stroke="#34546a" points="345.22,-39.36 243.59,-39.36 243.59,0 345.22,0 345.22,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="294.41" y="-22.98" font-family="Microsoft YaHei" font-size="10.92887660419597" fill="#ffffff">01 评测与监控中台</text>
+<text xml:space="preserve" text-anchor="middle" x="294.41" y="-9.78" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">回归 · 门禁 · Trace</text>
+</g>
+<!-- p05&#45;&gt;p01 -->
+<g id="edge1" class="edge">
+<title>p05-&gt;p01</title>
+<path fill="none" stroke="#3a6580" d="M193.58,-80.93C211.93,-69.96 235.82,-55.69 255.74,-43.79"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="256.89,-45.75 261.3,-40.46 254.56,-41.84 256.89,-45.75"></polygon>
+</g>
+<!-- p03 -->
+<g id="node2" class="node">
+<title>p03</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="363.1,-117.36 225.72,-117.36 225.72,-81.36 363.1,-81.36 363.1,-117.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="294.41" y="-96.06" font-family="Microsoft YaHei" font-size="10.342305544100393" fill="#2d3e4c">03 Harness 与 Agent Loop</text>
+</g>
+<!-- p03&#45;&gt;p01 -->
+<g id="edge2" class="edge">
+<title>p03-&gt;p01</title>
+<path fill="none" stroke="#3a6580" d="M294.41,-81.12C294.41,-71.27 294.41,-58.69 294.41,-47.56"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="296.68,-47.79 294.41,-41.29 292.13,-47.79 296.68,-47.79"></polygon>
+</g>
+<!-- p10 -->
+<g id="node3" class="node">
+<title>p10</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="474.83,-117.36 389.98,-117.36 389.98,-81.36 474.83,-81.36 474.83,-117.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="432.41" y="-96.06" font-family="Microsoft YaHei" font-size="10.254404398887692" fill="#2d3e4c">10 专属模型微调</text>
+</g>
+<!-- p10&#45;&gt;p01 -->
+<g id="edge3" class="edge">
+<title>p10-&gt;p01</title>
+<path fill="none" stroke="#3a6580" d="M401.44,-80.93C381.79,-69.87 356.16,-55.44 334.91,-43.48"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="336.27,-41.63 329.49,-40.43 334.04,-45.6 336.27,-41.63"></polygon>
+</g>
+<!-- p04 -->
+<g id="node4" class="node">
+<title>p04</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="110.82,-37.68 0,-37.68 0,-1.68 110.82,-1.68 110.82,-37.68"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="55.41" y="-16.38" font-family="Microsoft YaHei" font-size="10.023967921150359" fill="#2d3e4c">04 治理网关 L4 质量层</text>
+</g>
+<!-- p04&#45;&gt;p01 -->
+<g id="edge4" class="edge">
+<title>p04-&gt;p01:sw</title>
+<path fill="none" stroke="#3a6580" d="M92.8,-38.12C114.63,-48.88 137.91,-60.36 137.91,-60.36 137.91,-60.36 215.91,-60.36 215.91,-60.36 215.91,-60.36 229.41,-39.36 229.41,-39.36 229.41,-39.36 236.12,-17.68 240.4,-6.09"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="242.38,-7.24 242.97,-0.38 238.23,-5.37 242.38,-7.24"></polygon>
+</g>
+<!-- online -->
+<g id="node6" class="node">
+<title>online</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="217.08,-39.36 137.73,-39.36 137.73,0 217.08,0 217.08,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="177.41" y="-22.98" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">线上失败交互</text>
+<text xml:space="preserve" text-anchor="middle" x="177.41" y="-9.78" font-family="Microsoft YaHei" font-size="10.155249794667677" fill="#2d3e4c">固化为回归用例</text>
+</g>
+<!-- online&#45;&gt;p01 -->
+<g id="edge5" class="edge feedback">
+<title>online-&gt;p01</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M217.37,-19.68C220.05,-19.68 227.88,-19.68 235.75,-19.68"></path>
+<polygon fill="#4885a4" stroke="#4885a4" points="235.43,-21.96 241.93,-19.68 235.43,-17.41 235.43,-21.96"></polygon>
+</g>
+</g>
+</svg>
+</figure><p>为宠物电商分销与私域导购 Agent 提供离线评测、运行追踪与发布回归能力。围绕同品牌不同配方、适用犬猫、批次保质期、渠道价格权限和库存变化设置业务用例，验证模型、提示词和工具调用变更，并与项目四的质量治理层联动。</p>
+<ul>
+<li><strong>全链路评测体系</strong>　评估任务成功率、工具调用精度、上下文记忆对齐、RAG 召回率、业务规则遵循、异常容错，以及成本、时延与安全合规。按业务场景查看各项结果，定位检索、模型判断或工具执行的具体问题。</li>
+<li><strong>混合判定引擎</strong>　采用 80% 确定性代码断言和 20% LLM 裁判。用 Python 状态快照与 Mock 数据库校验工具参数和购物车操作前后的状态。按规则断言、轻量模型裁判、旗舰模型裁判三级处理，常规判定优先交给低成本环节。</li>
+<li><strong>批量调度与沙箱隔离</strong>　使用 <code>runner.py</code> 递归扫描按业务模块分组的 100+ 用例，支持一键全量回归。为用例提供独立的 Mock 数据库与状态重置沙箱，保证重复执行时的初始条件一致。</li>
+<li><strong>双层报告与 Trace 追踪</strong>　使用 <code>reporter.py</code> 生成 CI/CD 摘要，汇总通过率与失败分布。单例报告保留历史对话、工具调用和前后状态快照，便于追查商品规格串答、工具参数错误和购物车状态异常。</li>
+<li><strong>CI/CD 发布门禁</strong>　将回归结果接入合入流程，要求核心安全用例 100% 通过。整体通过率低于设定阈值时自动拦截合入，避免模型或提示词变更引入业务回退。</li>
+<li><strong>线上失败样本回流</strong>　将线上典型失败交互清洗后转成自动化用例，按「线上发现 → 固化用例 → 修复 → 回归验证」追踪，覆盖宠粮新旧包装混淆、库存变化、批次资料缺失和渠道价格口径错误等咨询场景。</li>
+</ul>
+<h4>线上失败样本回流</h4>
+<figure class="diagram online_failure_regression" data-diagram="online_failure_regression"><svg width="331pt" height="62pt" viewBox="0.00 0.00 331.00 62.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 48.96)">
+<title>online_failure_regression</title>
+<polygon fill="#ffffff" stroke="none" points="-12.96,12.96 -12.96,-48.96 317.76,-48.96 317.76,12.96 -12.96,12.96"></polygon>
+<!-- s1 -->
+<g id="node1" class="node">
+<title>s1</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="54.6,-36 0,-36 0,0 54.6,0 54.6,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="27.3" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">线上发现</text>
+</g>
+<!-- s2 -->
+<g id="node2" class="node focus">
+<title>s2</title>
+<polygon fill="#34546a" stroke="#34546a" points="138.2,-36 83.6,-36 83.6,0 138.2,0 138.2,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="110.9" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">固化用例</text>
+</g>
+<!-- s1&#45;&gt;s2 -->
+<g id="edge1" class="edge">
+<title>s1-&gt;s2</title>
+<path fill="none" stroke="#3a6580" d="M55.02,-18C61.5,-18 68.52,-18 75.31,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="75.11,-20.28 81.61,-18 75.11,-15.73 75.11,-20.28"></polygon>
+</g>
+<!-- s3 -->
+<g id="node3" class="node">
+<title>s3</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="221.2,-36 167.2,-36 167.2,0 221.2,0 221.2,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="194.2" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">修复</text>
+</g>
+<!-- s2&#45;&gt;s3 -->
+<g id="edge2" class="edge">
+<title>s2-&gt;s3</title>
+<path fill="none" stroke="#3a6580" d="M138.52,-18C145.04,-18 152.12,-18 158.94,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="158.78,-20.28 165.28,-18 158.78,-15.73 158.78,-20.28"></polygon>
+</g>
+<!-- s4 -->
+<g id="node4" class="node">
+<title>s4</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="304.8,-36 250.2,-36 250.2,0 304.8,0 304.8,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="277.5" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">回归验证</text>
+</g>
+<!-- s3&#45;&gt;s4 -->
+<g id="edge3" class="edge">
+<title>s3-&gt;s4</title>
+<path fill="none" stroke="#3a6580" d="M221.37,-18C227.91,-18 235.02,-18 241.9,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="241.81,-20.28 248.31,-18 241.81,-15.73 241.81,-20.28"></polygon>
+</g>
+</g>
+</svg>
+</figure></div></div><footer><span>返回项目关系总览</span><span>04</span></footer></section>
+<section class="sheet project-page project-2"><header><b>刘伟臣</b><span>项目二</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>02</b><span>项目二</span></div><h2 class="project-title">聚宠商品与私域咨询 AI 数据中心</h2><div class="diagram-caption">项目流程图</div><figure class="diagram data_platform" data-diagram="data_platform"><svg width="398pt" height="203pt" viewBox="0.00 0.00 398.00 203.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 187.2)">
+<title>data_platform</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-187.2 381.89,-187.2 381.89,15.84 -15.84,15.84"></polygon>
+<!-- chats -->
+<g id="node1" class="node">
+<title>chats</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="95.85,-105.36 0,-105.36 0,-66 95.85,-66 95.85,-105.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="47.93" y="-88.98" font-family="Microsoft YaHei" font-size="9.566637192651823" fill="#2d3e4c">分销与私域咨询对话</text>
+<text xml:space="preserve" text-anchor="middle" x="47.93" y="-75.78" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">原始业务数据</text>
+</g>
+<!-- p02 -->
+<g id="node2" class="node focus">
+<title>p02</title>
+<polygon fill="#34546a" stroke="#34546a" points="230.95,-105.36 137.85,-105.36 137.85,-66 230.95,-66 230.95,-105.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="184.4" y="-88.98" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">02 数据中台</text>
+<text xml:space="preserve" text-anchor="middle" x="184.4" y="-75.78" font-family="Microsoft YaHei" font-size="10.842732050832042" fill="#ffffff">清洗 · 脱敏 · 审核</text>
+</g>
+<!-- chats&#45;&gt;p02 -->
+<g id="edge1" class="edge">
+<title>chats-&gt;p02</title>
+<path fill="none" stroke="#3a6580" d="M96.34,-85.68C107.17,-85.68 118.75,-85.68 129.82,-85.68"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="129.76,-87.96 136.26,-85.68 129.76,-83.41 129.76,-87.96"></polygon>
+</g>
+<!-- p05 -->
+<g id="node3" class="node">
+<title>p05</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="353.68,-171.36 285.32,-171.36 285.32,-132 353.68,-132 353.68,-171.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="319.5" y="-154.98" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">05 商品咨询</text>
+<text xml:space="preserve" text-anchor="middle" x="319.5" y="-141.78" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">RAG 知识</text>
+</g>
+<!-- p02&#45;&gt;p05 -->
+<g id="edge2" class="edge">
+<title>p02-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M226.06,-105.84C242.65,-114.07 261.78,-123.55 278.32,-131.76"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="277.05,-133.66 283.88,-134.51 279.07,-129.59 277.05,-133.66"></polygon>
+</g>
+<!-- p10 -->
+<g id="node4" class="node">
+<title>p10</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="361.93,-105.36 277.07,-105.36 277.07,-66 361.93,-66 361.93,-105.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="319.5" y="-88.98" font-family="Microsoft YaHei" font-size="10.294438708596223" fill="#2d3e4c">10 专属模型微调</text>
+<text xml:space="preserve" text-anchor="middle" x="319.5" y="-75.78" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">训练语料</text>
+</g>
+<!-- p02&#45;&gt;p10 -->
+<g id="edge3" class="edge">
+<title>p02-&gt;p10</title>
+<path fill="none" stroke="#3a6580" d="M231.21,-85.68C243.3,-85.68 256.4,-85.68 268.69,-85.68"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="268.62,-87.96 275.12,-85.68 268.62,-83.41 268.62,-87.96"></polygon>
+</g>
+<!-- p09 -->
+<g id="node5" class="node">
+<title>p09</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="366.05,-39.36 272.95,-39.36 272.95,0 366.05,0 366.05,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="319.5" y="-22.98" font-family="Microsoft YaHei" font-size="9.94964652598526" fill="#2d3e4c">09 导购培训与考核</text>
+<text xml:space="preserve" text-anchor="middle" x="319.5" y="-9.78" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">知识文章</text>
+</g>
+<!-- p02&#45;&gt;p09 -->
+<g id="edge4" class="edge">
+<title>p02-&gt;p09</title>
+<path fill="none" stroke="#3a6580" d="M226.06,-65.52C240.25,-58.48 256.3,-50.52 271,-43.23"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="271.92,-45.32 276.74,-40.39 269.9,-41.24 271.92,-45.32"></polygon>
+</g>
+</g>
+</svg>
+</figure><p>将微信中的门店拿货、猫舍犬舍供货及私域零售咨询对话加工为可训练、可检索、可考核的数据资产，区分分销与零售场景，保留商品、渠道和版本关联；为项目五客服、项目十微调、项目九考核、项目七素材和项目八直播提供统一数据来源。</p>
+<ul>
+<li><strong>对话抽取与去重</strong>　设计 ETL → 原始库 → 暂存区 → 人工审核 → 多下游的全链路数据流水线：从微信本地 SQLite （MSG0-5.db + MicroMsg.db）抽取消息，完成通讯录 wxid →显示名映射、群消息发送者解析、时间过滤与 (session, timestamp,content) 去重后落 raw_chats 原始库（不可变）。</li>
+<li><strong>过滤与脱敏</strong>　构建 DataFilter 内容过滤 + 脱敏引擎：按 9 级优先级分类（系统 / 媒体 / 过短 / 敏感 / 闲聊 / 垃圾 / 高价值）丢弃噪声，对手机号，身份证，银行卡，邮箱 , API Key 做正则脱敏；设计多层冗余脱敏（清洗时 + 写入时 + 导出时三次），并将价格脱敏设为硬红线，杜绝微调模型泄露真实定价；将分销价、会员价与团购价作为敏感业务信息处理，避免不同渠道的价格随话术进入训练数据。</li>
+<li><strong>会话切分与审核</strong>　实现「一键清洗」对话块构建：基于 5 分钟时间窗切分会话、合并同角色连续消息、去重，并做自动预标注 （分类 / 质量分 / Q&amp;A 提取 / 敏感标记）；高质量数据进 staging_conversations 暂存区，经人工 approve/reject/ 编辑后作为唯一可信数据源。</li>
+<li><strong>训练数据导出</strong>　训练数据导出清洗（价格脱敏、风格修复、过短过滤、过长截断、占位符清理），一份数据多格式导出： ShareGPT / Alpaca / OpenAI JSONL （供项目十微调）与 RAG CSV （供项目五知识库），打通模型与数据的训练闭环。</li>
+<li><strong>知识库构建</strong>　构建向量知识库下游：对 approved 数据做 embedding （DashScope text-embedding-v3）写入 knowledge_chunks，并经 LLM 提炼为结构化 knowledge_articles （场景 / 客户话术 / 推荐回复 / 置信度），同时为项目五的 RAG 检索和项目九的 AI 考核出题提供核心素材。</li>
+<li><strong>下游数据回流</strong>　中台作为数据总线对接全业务：项目八直播切片的 ASR 转写结果回流入库留存，项目七素材中心的图片 / 视频反向补充多模态语料，真正实现 "AI 的一切都是数据 " 的闭环。</li>
+</ul>
+</div></div><footer><span>返回项目关系总览</span><span>05</span></footer></section>
+<section class="sheet project-page project-3"><header><b>刘伟臣</b><span>项目三</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>03</b><span>项目三</span></div><h2 class="project-title">基于宠物电商场景的 Harness 框架与自进化引擎</h2><div class="diagram-caption">项目流程图</div><figure class="diagram harness" data-diagram="harness"><svg width="454pt" height="137pt" viewBox="0.00 0.00 454.00 137.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 121.2)">
+<title>harness</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-121.2 437.67,-121.2 437.67,15.84 -15.84,15.84"></polygon>
+<!-- p05 -->
+<g id="node1" class="node">
+<title>p05</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="75.23,-105.36 4.13,-105.36 4.13,-66 75.23,-66 75.23,-105.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="39.68" y="-88.98" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">05 商品咨询</text>
+<text xml:space="preserve" text-anchor="middle" x="39.68" y="-75.78" font-family="Microsoft YaHei" font-size="10.107587822066089" fill="#2d3e4c">原有咨询系统</text>
+</g>
+<!-- p03 -->
+<g id="node2" class="node focus">
+<title>p03</title>
+<polygon fill="#34546a" stroke="#34546a" points="285.73,-72.36 148.35,-72.36 148.35,-33 285.73,-33 285.73,-72.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="217.04" y="-55.98" font-family="Microsoft YaHei" font-size="10.287642710467296" fill="#ffffff">03 Harness 与 Agent Loop</text>
+<text xml:space="preserve" text-anchor="middle" x="217.04" y="-42.78" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">模型决策与工具执行</text>
+</g>
+<!-- p05&#45;&gt;p03 -->
+<g id="edge1" class="edge upgrade">
+<title>p05-&gt;p03</title>
+<path fill="none" stroke="#2d3e4c" stroke-width="1.65" d="M75.32,-79.16C93.65,-75.71 116.93,-71.33 139.26,-67.13"></path>
+<polygon fill="#2d3e4c" stroke="#2d3e4c" stroke-width="1.65" points="139.66,-69.37 145.63,-65.93 138.82,-64.9 139.66,-69.37"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="113.85" y="-76.76" font-family="Microsoft YaHei" font-size="9.00" fill="#2d3e4c">架构升级</text>
+</g>
+<!-- p01 -->
+<g id="node3" class="node">
+<title>p01</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="421.83,-72.36 328.73,-72.36 328.73,-33 421.83,-33 421.83,-72.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="375.28" y="-55.98" font-family="Microsoft YaHei" font-size="9.88786770409264" fill="#2d3e4c">01 评测与监控中台</text>
+<text xml:space="preserve" text-anchor="middle" x="375.28" y="-42.78" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">轨迹追踪与回归</text>
+</g>
+<!-- p03&#45;&gt;p01 -->
+<g id="edge2" class="edge">
+<title>p03-&gt;p01</title>
+<path fill="none" stroke="#3a6580" d="M286.12,-52.68C297.63,-52.68 309.44,-52.68 320.53,-52.68"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="320.44,-54.96 326.94,-52.68 320.44,-50.41 320.44,-54.96"></polygon>
+</g>
+<!-- expert -->
+<g id="node4" class="node">
+<title>expert</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="79.35,-39.36 0,-39.36 0,0 79.35,0 79.35,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="39.68" y="-22.98" font-family="Microsoft YaHei" font-size="10.142526895894614" fill="#2d3e4c">专家教学与纠偏</text>
+<text xml:space="preserve" text-anchor="middle" x="39.68" y="-9.78" font-family="Microsoft YaHei" font-size="9.851826586848551" fill="#2d3e4c">样本与策略回流</text>
+</g>
+<!-- expert&#45;&gt;p03 -->
+<g id="edge3" class="edge feedback">
+<title>expert-&gt;p03</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M79.59,-27C97.48,-30.37 119.33,-34.48 140.26,-38.42"></path>
+<polygon fill="#4885a4" stroke="#4885a4" points="139.63,-40.62 146.44,-39.58 140.47,-36.14 139.63,-40.62"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="113.85" y="-37.89" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">反馈</text>
+</g>
+</g>
+</svg>
+</figure><p>从零设计并实现模型无关、工具可插拔的 Agent 运行时底座（Harness），支持项目五在宠粮配方与规格查询、批次资料查找、门店拿货和库存确认等售前场景中自主决策，并通过专家纠偏持续更新应答策略。参考 Claude Code 的架构，以通用循环和标准化工具承载不同咨询流程。</p>
+<h4>一、 Harness 架构底座 : 模型无关、工具可插拔的 Agent 运行时</h4>
+<ul>
+<li><strong>接口解耦</strong>　双抽象 + 注册表解耦 : 以 LLMProvider 抽象隔离大模型、 Tool 抽象 + 注册表承载能力 ,Loop 引擎只依赖接口、与具体模型 / 工具零耦合，新增模型仅实现一个 chat() 适配器，新增能力仅登记一个 Tool, 业务与循环代码零改动。</li>
+<li><strong>模型适配</strong>　模型热切换 : 配置驱动在「离线 Mock 桩」与「真实大模型」间一键切换—— Mock 保证 CI/ 演示可离线复现 , ARK 接入真实豆包，同一套 Loop 无差别运行。</li>
+<li><strong>调用协议</strong>　标准化消息协议 : 内部统一采用 tool_call / tool_result 配对结构，与 OpenAI / Anthropic function calling 同构 , provider 层近乎零转换成本，可平滑接入任意兼容模型，相比早期自定义格式需在适配层伪造调用配对，重构后彻底消除该耦合。</li>
+</ul>
+<h4>二、 Agent Loop 架构 : 模型自主决策的推理 - 行动循环</h4>
+<ul>
+<li><strong>自主决策循环</strong>　Model-driven 自主循环 : 实现 " 推理 → 工具选择 → 调用 → 观察 → 再决策 → 终止 " 闭环，决策权完全交给模型，意图识别隐式融入工具选择，去除独立意图分类模块——这正是 Claude Code 式 Agent 与传统 Workflow 的架构分水岭。</li>
+<li><strong>并行工具调用</strong>　单步多工具并行 : 重构 LLMDecision 支持一步并行发起多个工具调用并批量回填观察结果， 提升复杂问题处理效率 ( 对齐主流模型的 parallel tool use)。</li>
+<li><strong>异常回填</strong>　“错误即上下文”自纠错 : 工具异常 / 未知调用被捕获并转为 observation 回填，由模型自我纠正而非中断会话，显著提升鲁棒性。</li>
+<li><strong>运行边界</strong>　确定性边界护栏 : 内置最大步数 + 超时双重限制防止死循环与失控，超限自动降级转人工，保证服务可预期。</li>
+<li><strong>链路追踪</strong>　全链路可观测 : 结构化记录每一步 " 思考 - 调用 - 结果 "Trace，配合项目一（评测中台）支撑线上排障。</li>
+</ul>
+</div></div><footer><span>返回项目关系总览</span><span>06</span></footer></section>
+<section class="sheet project-page project-3 continued"><header><b>刘伟臣</b><span>项目三 · 续</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>03</b><span>项目三　续页</span></div><h2 class="project-title">基于宠物电商场景的 Harness 框架与自进化引擎</h2><h4>三、 AI 自进化 : 示范学习 + 人在环自纠错闭环</h4>
+<figure class="diagram expert_feedback" data-diagram="expert_feedback"><svg width="397pt" height="95pt" viewBox="0.00 0.00 397.00 95.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 79.32)">
+<title>expert_feedback</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-79.32 381.14,-79.32 381.14,15.84 -15.84,15.84"></polygon>
+<!-- question -->
+<g id="node1" class="node">
+<title>question</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="95.85,-63.48 0,-63.48 0,-24.12 95.85,-24.12 95.85,-63.48"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="47.93" y="-47.1" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">客户问题</text>
+<text xml:space="preserve" text-anchor="middle" x="47.93" y="-33.9" font-family="Microsoft YaHei" font-size="9.739654789793915" fill="#2d3e4c">无法回答或需要纠偏</text>
+</g>
+<!-- expert -->
+<g id="node2" class="node focus">
+<title>expert</title>
+<polygon fill="#34546a" stroke="#34546a" points="234.7,-63.48 138.85,-63.48 138.85,-24.12 234.7,-24.12 234.7,-63.48"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="186.78" y="-47.1" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">专家补充</text>
+<text xml:space="preserve" text-anchor="middle" x="186.78" y="-33.9" font-family="Microsoft YaHei" font-size="9.666577323436586" fill="#ffffff">标准答案与处理原因</text>
+</g>
+<!-- question&#45;&gt;expert -->
+<g id="edge1" class="edge">
+<title>question-&gt;expert</title>
+<path fill="none" stroke="#3a6580" d="M96.02,-43.8C107.2,-43.8 119.23,-43.8 130.73,-43.8"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="130.58,-46.08 137.08,-43.8 130.58,-41.53 130.58,-46.08"></polygon>
+</g>
+<!-- samples -->
+<g id="node3" class="node">
+<title>samples</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="365.3,-63.48 277.7,-63.48 277.7,-24.12 365.3,-24.12 365.3,-63.48"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="321.5" y="-47.1" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">样本与策略</text>
+<text xml:space="preserve" text-anchor="middle" x="321.5" y="-33.9" font-family="Microsoft YaHei" font-size="9.841265817813467" fill="#2d3e4c">后续咨询继续复用</text>
+</g>
+<!-- expert&#45;&gt;samples -->
+<g id="edge2" class="edge">
+<title>expert-&gt;samples</title>
+<path fill="none" stroke="#3a6580" d="M234.94,-43.8C246.2,-43.8 258.27,-43.8 269.69,-43.8"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="269.45,-46.08 275.95,-43.8 269.45,-41.53 269.45,-46.08"></polygon>
+</g>
+<!-- samples&#45;&gt;question -->
+<g id="edge3" class="edge feedback">
+<title>samples-&gt;question</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M281.12,-23.69C258.56,-12.18 234.7,0 234.7,0 234.7,0 138.85,0 138.85,0 138.85,0 118.49,-9.92 97.14,-20.31"></path>
+<polygon fill="#4885a4" stroke="#4885a4" points="96.41,-18.14 91.56,-23.03 98.4,-22.23 96.41,-18.14"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="186.78" y="-2.7" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">复用于后续咨询</text>
+</g>
+</g>
+</svg>
+</figure><ul>
+<li><strong>专家教学</strong>　示范学习替代微调 : 业务专家以「问题 + 标准答案 + 套路原因」对话式教学 → 样本入库 → LLM 自动归纳 " 套路总纲 " → 注入系统提示词驱动真实回复。相比微调，轻量、可解释，更契合业务话术高频迭代。</li>
+<li><strong>相似意图</strong>　语义泛化，举一反三 : 服务时召回全量样本交大模型语义精判，换问法 / 相似意图自动命中套路，未教过且无把握的问题自动转人工，守住事实红线。</li>
+<li><strong>规则合并</strong>　状态合并 ( 可控进化 ): 套路总纲支持人工改写并持久化，重归纳时以人工版为基底增量融合新样本 ( 冲突以人工为准 ), 坚持单一数据源、杜绝规则漂移。</li>
+<li><strong>人工纠偏</strong>　自纠错闭环 + 点评式教学 : 答不上 → 工单 → 专家补充 → 入库 → 下次答对，并支持实测中对回复提 " 纠偏意见 ", Agent 即时重答、满意后一键固化为样本并自动合并进总纲。</li>
+<li><strong>提示词优先级</strong>　提示词分层治理 : 业务铁律 &gt; 套路总纲 &gt; 召回样本话术，分层拼装、优先级明确，约束门店分销价、会员价与团购价等需严格校验的业务动作，身份或授权不明确时交由销售确认。</li>
+</ul>
+</div></div><footer><span>返回项目关系总览</span><span>07</span></footer></section>
+<section class="sheet project-page project-4"><header><b>刘伟臣</b><span>项目四</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>04</b><span>项目四</span></div><h2 class="project-title">Agent 基础设施与 AI 研发效能平台</h2><div class="diagram-caption">项目流程图</div><figure class="diagram governance" data-diagram="governance"><svg width="410pt" height="160pt" viewBox="0.00 0.00 410.00 160.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 144)">
+<title>governance</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-144 394.56,-144 394.56,15.84 -15.84,15.84"></polygon>
+<!-- p04 -->
+<g id="node1" class="node focus">
+<title>p04</title>
+<polygon fill="#34546a" stroke="#34546a" points="236.48,-128.16 115.88,-128.16 115.88,-88.8 236.48,-88.8 236.48,-128.16"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="176.18" y="-111.78" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">04 统一治理网关</text>
+<text xml:space="preserve" text-anchor="middle" x="176.18" y="-98.58" font-family="Microsoft YaHei" font-size="9.198569677280737" fill="#ffffff">共享模型网关、工具与记忆</text>
+</g>
+<!-- p05 -->
+<g id="node2" class="node">
+<title>p05</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="68.35,-36 0,-36 0,0 68.35,0 68.35,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="34.18" y="-14.7" font-family="Microsoft YaHei" font-size="10.96199289434454" fill="#2d3e4c">05 商品咨询</text>
+</g>
+<!-- p04&#45;&gt;p05 -->
+<g id="edge1" class="edge">
+<title>p04-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M145.71,-88.5C123.16,-74.45 92.41,-55.29 68.91,-40.64"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="70.18,-38.75 63.46,-37.25 67.77,-42.62 70.18,-38.75"></polygon>
+</g>
+<!-- p06 -->
+<g id="node3" class="node">
+<title>p06</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="163.35,-36 95,-36 95,0 163.35,0 163.35,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="129.18" y="-14.7" font-family="Microsoft YaHei" font-size="10.758954388097314" fill="#2d3e4c">06 内容生成</text>
+</g>
+<!-- p04&#45;&gt;p06 -->
+<g id="edge2" class="edge">
+<title>p04-&gt;p06</title>
+<path fill="none" stroke="#3a6580" d="M166.21,-88.72C159.12,-75.38 149.55,-57.35 141.91,-42.97"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="144.1,-42.25 139.04,-37.57 140.08,-44.38 144.1,-42.25"></polygon>
+</g>
+<!-- p08 -->
+<g id="node4" class="node">
+<title>p08</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="258.35,-36 190,-36 190,0 258.35,0 258.35,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="224.18" y="-14.7" font-family="Microsoft YaHei" font-size="10.758954388097314" fill="#2d3e4c">08 直播切片</text>
+</g>
+<!-- p04&#45;&gt;p08 -->
+<g id="edge3" class="edge">
+<title>p04-&gt;p08</title>
+<path fill="none" stroke="#3a6580" d="M186.35,-88.72C193.59,-75.38 203.37,-57.35 211.17,-42.97"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="213,-44.37 214.1,-37.57 209,-42.2 213,-44.37"></polygon>
+</g>
+<!-- p01 -->
+<g id="node5" class="node">
+<title>p01</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="378.73,-36 285.62,-36 285.62,0 378.73,0 378.73,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="332.18" y="-14.7" font-family="Microsoft YaHei" font-size="9.887633478202048" fill="#2d3e4c">01 评测与监控中台</text>
+</g>
+<!-- p04&#45;&gt;p01 -->
+<g id="edge4" class="edge">
+<title>p04-&gt;p01</title>
+<path fill="none" stroke="#3a6580" d="M209.64,-88.5C234.62,-74.33 268.78,-54.96 294.68,-40.27"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="295.56,-42.38 300.1,-37.19 293.32,-38.42 295.56,-42.38"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="280.39" y="-59.7" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">质量层联动</text>
+</g>
+</g>
+</svg>
+</figure><p>按分层图重构 AI 体系，为项目五（宠物商品咨询）、项目六（私域内容运营）、项目八（直播切片）等 AI 应用提供统一网关支撑，将渠道权限、工具执行和质量评估纳入统一治理：L1 收供应商、L2 收调用、L3 收能力、L4 收质量、L5 收连接；并把同一套“验证左移”的方法用于研发协作。</p>
+<h4>A. Agent 五层治理平台</h4>
+<ul>
+<li><strong>供应商接入</strong>　L1 供应商底座：确立 " 全量用云端 API、不自建 GPU" 决策并连同失效条件归档；建立供应商清单与主备双供组合，硬编码 API Key 全量收编进密钥库、路由层只持 secret_ref ——零部署。</li>
+<li><strong>网关路由</strong>　L2 模型网关： N×M 直连收敛为沙漏，应用只留网关地址 + 虚拟 Key；逻辑模型名使换模型只改一行路由、应用零改造；三级配额 + RPM/ 月度双限 + 失败 3 次熔断；主链路零数据库查询。</li>
+<li><strong>工具与记忆</strong>　L3 平台能力层：知识、工具中枢（模型只出意图、执行权永在平台， R1/R2/R3 分级）、记忆（结构化槽位永不裁剪，按 user_id 一键删除出报告）。</li>
+<li><strong>质量基础设施</strong>　L4 质量基础设施：与项目一（评测中台）深度联动，实现评测集资产化 + RAG/ 模型 /Agent 三层评测 + 打分成本阶梯；四要素变更自动触发回归、按场景拆分对比基线，实测降本换模型总均分跌 3 分、投诉安抚场景跌 12 分，据此按场景分流模型，成本降 30% 且质量持平；护栏四道关（输入 / 检索 / 执行 / 输出）。</li>
+<li><strong>协议接入</strong>　L5 协议层： MCP 通用服务、 A2A 连跨团队 Agent、 AG-UI 连人（双向事件流，人工确认在前端落地）、 A2UI 生成界面（白名单约束的结构描述，新增表单不占前端排期）。</li>
+</ul>
+<h4>B. Ai 研发工程效能提升</h4>
+<ul>
+<li><strong>工程约定</strong>　6. 上下文层：约定与禁区写入 AGENTS.md / .cursor/rules， SOP 写成 Agent 可执行 Skills，同仓同版本走 PR 演进；读者从 " 新员工 " 变成 " 每一个 Agent 会话 "，故人工维护并在 Retro 沉淀形成复利。</li>
+<li><strong>规格评审</strong>　7. 意图层：确立 Propose → Apply → Verify → Archive 生命周期，评审对象从代码前移到 spec； spec 与实现同 PR ——人看意图与架构、 AI 校验实现一致性，增量 spec 归档进活规范库。</li>
+<li><strong>并行开发</strong>　8. 执行层： git worktree 给每个 Agent 物理隔离目录；并行前强制三项独立性检查（文件互斥 / 接口稳定 / 范围有界）；验证得出瓶颈在任务切分而非 Agent 数量，甜蜜点单人 3 – 5 个。</li>
+<li><strong>合入门禁</strong>　9. 门禁层：人评审 spec 与架构、 AI Reviewer 代码初审、自动化门禁全绿才有资格进人审；分支模型回摆 Trunk-Based；对 Agent 产品另建 Evals 即测试（prompt/ 评测集 / 脚本进 git，改 prompt 必跑回归），与 L4 共用评估底座。</li>
+</ul>
+</div></div><footer><span>返回项目关系总览</span><span>08</span></footer></section>
+<section class="sheet project-page project-5"><header><b>刘伟臣</b><span>项目五</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>05</b><span>项目五</span></div><h2 class="project-title">进口宠粮多轮导购与渠道交易协同 Agent</h2><div class="diagram-caption">项目流程图</div><figure class="diagram consultation" data-diagram="consultation"><svg width="454pt" height="259pt" viewBox="0.00 0.00 454.00 259.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 243.6)">
+<title>consultation</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-243.6 438.01,-243.6 438.01,15.84 -15.84,15.84"></polygon>
+<!-- p02 -->
+<g id="node1" class="node">
+<title>p02</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="68.92,-227.76 0.57,-227.76 0.57,-191.76 68.92,-191.76 68.92,-227.76"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="34.75" y="-206.46" font-family="Microsoft YaHei" font-size="10.898896966377274" fill="#2d3e4c">02 数据中台</text>
+</g>
+<!-- p05 -->
+<g id="node5" class="node focus">
+<title>p05</title>
+<polygon fill="#34546a" stroke="#34546a" points="253.42,-128.16 174.07,-128.16 174.07,-88.8 253.42,-88.8 253.42,-128.16"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="213.75" y="-111.78" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">05 商品咨询</text>
+<text xml:space="preserve" text-anchor="middle" x="213.75" y="-98.58" font-family="Microsoft YaHei" font-size="10.094913842481937" fill="#ffffff">门店分销与私域</text>
+</g>
+<!-- p02&#45;&gt;p05 -->
+<g id="edge1" class="edge">
+<title>p02-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M34.4,-191.54C34.21,-181.48 33.99,-170.76 33.99,-170.76 33.99,-170.76 33.99,-149.16 33.99,-149.16 33.99,-149.16 112.94,-131.73 166.19,-119.98"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="166.52,-122.24 172.37,-118.61 165.54,-117.79 166.52,-122.24"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="51.37" y="-157.26" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">RAG 知识</text>
+</g>
+<!-- p07 -->
+<g id="node2" class="node">
+<title>p07</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="198.3,-227.76 105.2,-227.76 105.2,-191.76 198.3,-191.76 198.3,-227.76"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="151.75" y="-206.46" font-family="Microsoft YaHei" font-size="9.969435781315218" fill="#2d3e4c">07 知识与素材中心</text>
+</g>
+<!-- p07&#45;&gt;p05 -->
+<g id="edge2" class="edge">
+<title>p07-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M162.54,-191.47C172.22,-175.97 186.55,-153.02 197.6,-135.34"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="199.48,-136.61 201,-129.89 195.63,-134.2 199.48,-136.61"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="205.17" y="-162.66" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">文本、图片</text>
+<text xml:space="preserve" text-anchor="middle" x="205.17" y="-151.86" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">与视频</text>
+</g>
+<!-- p10 -->
+<g id="node3" class="node">
+<title>p10</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="310.17,-227.76 225.32,-227.76 225.32,-191.76 310.17,-191.76 310.17,-227.76"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="267.75" y="-206.46" font-family="Microsoft YaHei" font-size="10.292432820162599" fill="#2d3e4c">10 专属模型微调</text>
+</g>
+<!-- p10&#45;&gt;p05 -->
+<g id="edge3" class="edge">
+<title>p10-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M258.34,-191.47C249.91,-175.97 237.43,-153.02 227.81,-135.34"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="229.98,-134.56 224.87,-129.94 225.98,-136.73 229.98,-134.56"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="259.08" y="-157.26" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">微调模型</text>
+</g>
+<!-- p04 -->
+<g id="node4" class="node">
+<title>p04</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="422.17,-227.76 337.32,-227.76 337.32,-191.76 422.17,-191.76 422.17,-227.76"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="379.75" y="-206.46" font-family="Microsoft YaHei" font-size="10.197067597223569" fill="#2d3e4c">04 统一治理网关</text>
+</g>
+<!-- p04&#45;&gt;p05 -->
+<g id="edge4" class="edge">
+<title>p04-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M350.83,-191.47C323.54,-175.15 282.43,-150.56 252.35,-132.57"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="253.77,-130.77 247.03,-129.38 251.44,-134.67 253.77,-130.77"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="335.24" y="-157.26" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">网关与执行治理</text>
+</g>
+<!-- p05&#45;&gt;p02 -->
+<g id="edge7" class="edge feedback">
+<title>p05:w-&gt;p02:w</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M173.07,-108.48C173.07,-108.48 70.75,-170.76 70.75,-170.76 70.75,-170.76 0.57,-191.76 0.57,-191.76 0.57,-191.76 0.27,-197.14 0,-202.02"></path>
+<polygon fill="#4885a4" stroke="#4885a4" points="-2.26,-201.63 -0.35,-208.25 2.29,-201.89 -2.26,-201.63"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="117.34" y="-157.26" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">样本回流</text>
+</g>
+<!-- p03 -->
+<g id="node6" class="node">
+<title>p03</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="211.44,-36 74.05,-36 74.05,0 211.44,0 211.44,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="142.75" y="-14.7" font-family="Microsoft YaHei" font-size="10.356600526664018" fill="#2d3e4c">03 Harness 与 Agent Loop</text>
+</g>
+<!-- p05&#45;&gt;p03 -->
+<g id="edge5" class="edge upgrade">
+<title>p05-&gt;p03</title>
+<path fill="none" stroke="#2d3e4c" stroke-width="1.65" d="M198.69,-88.72C187.98,-75.38 173.52,-57.35 161.98,-42.97"></path>
+<polygon fill="#2d3e4c" stroke="#2d3e4c" stroke-width="1.65" points="163.98,-41.83 158.14,-38.18 160.43,-44.68 163.98,-41.83"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="200.62" y="-59.7" font-family="Microsoft YaHei" font-size="9.00" fill="#2d3e4c">咨询架构升级</text>
+</g>
+<!-- p01 -->
+<g id="node7" class="node">
+<title>p01</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="331.3,-36 238.2,-36 238.2,0 331.3,0 331.3,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="284.75" y="-14.7" font-family="Microsoft YaHei" font-size="9.969431563620526" fill="#2d3e4c">01 评测与监控中台</text>
+</g>
+<!-- p05&#45;&gt;p01 -->
+<g id="edge6" class="edge">
+<title>p05-&gt;p01</title>
+<path fill="none" stroke="#3a6580" d="M228.8,-88.72C239.7,-75.13 254.5,-56.69 266.14,-42.19"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="267.67,-43.91 269.97,-37.42 264.12,-41.06 267.67,-43.91"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="270.37" y="-59.7" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">自动化评测</text>
+</g>
+</g>
+</svg>
+</figure><p>面向宠物店、猫舍犬舍及宠物主题门店的分销拿货与私域散客选购，使用项目二清洗后的咨询对话建立 RAG 知识库，支持实时语音与图文应答，承接官网留资后由销售跟进的商品咨询。围绕猫狗粮成分、适用犬猫、喂食量、保质期与批次、适口性、防伪和退换货检索依据；通过多轮澄清确认分销／零售客户身份、品牌、配方与规格，按渠道授权确认价格口径，衔接库存确认及私有销售后台下单引导。对资料缺失、过敏等需要进一步确认的问题转人工处理。</p>
+<ul>
+<li><strong>混合检索</strong>　知识库直接消费项目二（AI 数据中台）导出的 RAG 数据，采用自定义标识符切片解决语义截断，应用 HNSW_HYBRID 混合检索 + Int8 量化，构建 Metadata 标签过滤机制，按商品 SKU、包装版本和渠道范围约束召回，存储空间降低 75%。</li>
+<li><strong>图文视频应答</strong>　深度联动项目七（多模态知识库与数字化素材管控中心），命中图片、视频等素材后以「文字 + 图片 + 视频」混排分条返回，让语音 / 图文客服具备多模态应答能力，帮助导购核对宠粮包装、具体规格和直播展示内容。</li>
+<li><strong>候选重排</strong>　针对语音场景通过降维 + 精简 Limit 策略，引入 base-rerank 轻量模型，动态平衡 dense_weight 权重，在保持语义理解的同时显著提升专有名词命中率，检索速度提升 4 倍。</li>
+<li><strong>首字延迟</strong>　极致优化 LLM 推理链路：固定 RAG 检索片段排序、合并 System Prompt 消息体，深度触发模型前缀缓存 （Prefix Caching）与 KV Cache，将复杂 RAG 场景的首字延迟（TTFT）从 15s 压缩至 2s 内；并结合项目四 （分层治理网关）做模型选型与资源池优先级调优。</li>
+<li><strong>实时语音</strong>　深度优化 RTC 语音链路（ASR/TTS）：基于 ASR 实时捕获用户情感波动，配合 TTS 声音复刻实现情绪化回复；结合 FEC 前向纠错 + 自适应 Jitter Buffer，在 50% 高丢包环境下实现语音对话无感知恢复。</li>
+<li><strong>评测反馈</strong>　基于 Prompt Pilot 管理提示词，协同项目一（评测中台）构建评测集实现自动化评分与版本对比；对负样本用智能优化算法做提示词重构，并将高质量样本回流项目二（AI 数据中台）沉淀，为项目十（微调工程）储备语料，保障回复准确性与一致性。</li>
+<li><strong>推理预算</strong>　接入经项目十（专属微调工程）训练后的模型作为 LLM 层，通过缩短 system prompt 进一步降低 TTFT；并建立 Max Token 分级控制模型，按 95% 覆盖率边界动态配置推理 / 输出比例，提升单请求 Token 利用率。</li>
+</ul>
+</div></div><footer><span>返回项目关系总览</span><span>09</span></footer></section>
+<section class="sheet project-page project-6"><header><b>刘伟臣</b><span>项目六</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>06</b><span>项目六</span></div><h2 class="project-title">宠物品牌自媒体运营与内容创作 Agent</h2><div class="diagram-caption">项目流程图</div><figure class="diagram content_generation" data-diagram="content_generation"><svg width="402pt" height="160pt" viewBox="0.00 0.00 402.00 160.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 144)">
+<title>content_generation</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-144 386.06,-144 386.06,15.84 -15.84,15.84"></polygon>
+<!-- p04 -->
+<g id="node1" class="node">
+<title>p04</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="84.85,-128.16 0,-128.16 0,-92.16 84.85,-92.16 84.85,-128.16"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="42.42" y="-106.86" font-family="Microsoft YaHei" font-size="10.217473250552178" fill="#2d3e4c">04 统一治理网关</text>
+</g>
+<!-- p06 -->
+<g id="node2" class="node focus">
+<title>p06</title>
+<polygon fill="#34546a" stroke="#34546a" points="82.1,-39.36 2.75,-39.36 2.75,0 82.1,0 82.1,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="42.42" y="-22.98" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">06 内容生成</text>
+<text xml:space="preserve" text-anchor="middle" x="42.42" y="-9.78" font-family="Microsoft YaHei" font-size="10.19372453658631" fill="#ffffff">商品介绍与图片</text>
+</g>
+<!-- p04&#45;&gt;p06 -->
+<g id="edge1" class="edge">
+<title>p04-&gt;p06</title>
+<path fill="none" stroke="#3a6580" d="M42.42,-91.68C42.42,-79.02 42.42,-61.67 42.42,-47.29"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="44.7,-47.67 42.43,-41.17 40.15,-47.67 44.7,-47.67"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="66.05" y="-63.06" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">治理与成本核算</text>
+</g>
+<!-- p07 -->
+<g id="node3" class="node">
+<title>p07</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="228.98,-39.36 135.88,-39.36 135.88,0 228.98,0 228.98,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="182.43" y="-22.98" font-family="Microsoft YaHei" font-size="9.986704848932316" fill="#2d3e4c">07 知识与素材中心</text>
+<text xml:space="preserve" text-anchor="middle" x="182.43" y="-9.78" font-family="Microsoft YaHei" font-size="10.470155532769539" fill="#2d3e4c">关联商品与维护人</text>
+</g>
+<!-- p06&#45;&gt;p07 -->
+<g id="edge2" class="edge">
+<title>p06-&gt;p07</title>
+<path fill="none" stroke="#3a6580" d="M82.21,-19.68C86.35,-19.68 89.09,-19.68 89.09,-19.68 89.09,-19.68 114.24,-19.68 127.62,-19.68"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="127.61,-21.96 134.11,-19.68 127.61,-17.41 127.61,-21.96"></polygon>
+</g>
+<!-- p05 -->
+<g id="node4" class="node">
+<title>p05</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="370.23,-39.36 282.62,-39.36 282.62,0 370.23,0 370.23,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="326.43" y="-22.98" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">05 商品咨询</text>
+<text xml:space="preserve" text-anchor="middle" x="326.43" y="-9.78" font-family="Microsoft YaHei" font-size="9.794704321848998" fill="#2d3e4c">调用图文视频素材</text>
+</g>
+<!-- p07&#45;&gt;p05 -->
+<g id="edge3" class="edge">
+<title>p07-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M229.24,-19.68C230,-19.68 230.43,-19.68 230.43,-19.68 230.43,-19.68 259.72,-19.68 274.34,-19.68"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="274.18,-21.96 280.68,-19.68 274.18,-17.41 274.18,-21.96"></polygon>
+</g>
+</g>
+</svg>
+</figure><p>面向平台商品展示、门店分销和私域社群的内容复用，围绕进口宠粮成分、适用对象、批次与防伪说明，以及猫砂等复购品类生成商品图、商品介绍和推广文案。将成分与适用性表述纳入人工审稿，生成图片按商品和渠道关联至项目七，减少运营团队反复找图、改文案和分发素材的工作量。</p>
+<ul>
+<li><strong>工作流与状态恢复</strong>　基于 LangGraph 构建多阶段内容生成工作流，用 SubGraph 子图将选题、写作、配图拆为独立编排单元；通过 PostgreSQL Checkpointer 持久化状态，支持任意历史节点回滚与增量重试，将故障恢复粒度从整图细化到单节点。</li>
+<li><strong>成本核算</strong>　设计 MetricsContext 上下文管理器做 LLM 全链路追踪，采集各节点 Token 消耗、推理延迟、错误率，结合项目四（分层治理平台）的定价模型完成成本核算，为模型选型提供数据支撑。</li>
+<li><strong>流式输出</strong>　实现 SSE 流式输出与 LangGraph astream_events 深度集成，监听 on_chat_model_stream 捕获 Token 级实时流，配合前端 ReadableStream 将感知 TTFT 降低 60%，并保证流式 / 非流式下 Checkpointer 数据结构一致。</li>
+<li><strong>异步配图</strong>　针对配图批量生成做异步并行优化： asyncio.gather + run_in_executor 将同步 API 封装为协程并发执行，引入指数退避重试（1s → 2s → 4s）应对服务抖动，整体生成耗时缩减 70%。</li>
+<li><strong>模型路由</strong>　构建多模型动态路由：简单任务走轻量 Flash 模型、复杂任务走旗舰模型，配合 with_structured_output 做 Pydantic Schema 强约束，并用 JSON Mode + 手动解析解决结构化输出与 Token 统计不兼容问题，降低 40% 推理成本。</li>
+<li><strong>调试与追踪</strong>　设计环境变量驱动的 Mock 开关体系（llm/image/checkpointer）解耦外部服务，配合 Swagger UI 可视化评测与 Ngrok 公网映射，将本地调试效率提升 3 倍；接入 LangSmith + structlog + request_id 实现全链路可观测， 问题定位从小时级压缩到分钟级。</li>
+<li><strong>服务稳定性</strong>　基于 SlowAPI 接口限流 + 熔断降级 + /health 健康检查 + 优雅关闭保障容器化高可用；生成的商品图直接写入项目七（多模态素材中心），经离线增强后成为项目五（AI 客服）的多模态回复素材，形成 " 生成即沉淀 " 的闭环。</li>
+</ul>
+</div></div><footer><span>返回项目关系总览</span><span>10</span></footer></section>
+<section class="sheet project-page project-7"><header><b>刘伟臣</b><span>项目七</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>07</b><span>项目七</span></div><h2 class="project-title">聚宠商品知识与多模态素材 RAG 管控中心</h2><div class="diagram-caption">项目流程图</div><figure class="diagram assets" data-diagram="assets"><svg width="410pt" height="137pt" viewBox="0.00 0.00 410.00 137.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 121.2)">
+<title>assets</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-121.2 394,-121.2 394,15.84 -15.84,15.84"></polygon>
+<!-- p06 -->
+<g id="node1" class="node">
+<title>p06</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="71.1,-105.36 0,-105.36 0,-66 71.1,-66 71.1,-105.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="35.55" y="-88.98" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">06 内容生成</text>
+<text xml:space="preserve" text-anchor="middle" x="35.55" y="-75.78" font-family="Microsoft YaHei" font-size="10.46455865011362" fill="#2d3e4c">商品图与介绍</text>
+</g>
+<!-- p07 -->
+<g id="node3" class="node focus">
+<title>p07</title>
+<polygon fill="#34546a" stroke="#34546a" points="238.06,-78.96 114.1,-78.96 114.1,-26.4 238.06,-26.4 238.06,-78.96"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="176.08" y="-62.58" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">07 知识与素材中心</text>
+<text xml:space="preserve" text-anchor="middle" x="176.08" y="-49.38" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">文本、图片、视频</text>
+<text xml:space="preserve" text-anchor="middle" x="176.08" y="-36.18" font-family="Microsoft YaHei" font-size="10.437422889174353" fill="#ffffff">商品 ID · 责任人 · 维护人</text>
+</g>
+<!-- p06&#45;&gt;p07 -->
+<g id="edge1" class="edge">
+<title>p06-&gt;p07</title>
+<path fill="none" stroke="#3a6580" d="M71.51,-77.35C82.13,-74.82 94.19,-71.95 106.23,-69.08"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="106.44,-71.37 112.24,-67.65 105.39,-66.94 106.44,-71.37"></polygon>
+</g>
+<!-- p08 -->
+<g id="node2" class="node">
+<title>p08</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="71.1,-39.36 0,-39.36 0,0 71.1,0 71.1,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="35.55" y="-22.98" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">08 直播切片</text>
+<text xml:space="preserve" text-anchor="middle" x="35.55" y="-9.78" font-family="Microsoft YaHei" font-size="10.35393937504033" fill="#2d3e4c">商品介绍视频</text>
+</g>
+<!-- p08&#45;&gt;p07 -->
+<g id="edge2" class="edge">
+<title>p08-&gt;p07</title>
+<path fill="none" stroke="#3a6580" d="M71.51,-28.01C82.13,-30.54 94.19,-33.41 106.23,-36.28"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="105.39,-38.42 112.24,-37.71 106.44,-33.99 105.39,-38.42"></polygon>
+</g>
+<!-- p05 -->
+<g id="node4" class="node">
+<title>p05</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="378.16,-105.36 307.06,-105.36 307.06,-66 378.16,-66 378.16,-105.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="342.61" y="-88.98" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">05 商品咨询</text>
+<text xml:space="preserve" text-anchor="middle" x="342.61" y="-75.78" font-family="Microsoft YaHei" font-size="10.353944162022911" fill="#2d3e4c">商品关联应答</text>
+</g>
+<!-- p07&#45;&gt;p05 -->
+<g id="edge3" class="edge">
+<title>p07-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M238.34,-64.97C258.49,-69.01 280.43,-73.41 298.89,-77.11"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="298.27,-79.31 305.09,-78.36 299.17,-74.85 298.27,-79.31"></polygon>
+</g>
+<!-- p02 -->
+<g id="node5" class="node">
+<title>p02</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="376.78,-38.68 308.43,-38.68 308.43,-2.68 376.78,-2.68 376.78,-38.68"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="342.61" y="-17.38" font-family="Microsoft YaHei" font-size="10.84819215822683" fill="#2d3e4c">02 数据中台</text>
+</g>
+<!-- p07&#45;&gt;p02 -->
+<g id="edge4" class="edge feedback">
+<title>p07-&gt;p02</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M238.34,-40.76C258.97,-36.75 281.48,-32.37 300.21,-28.73"></path>
+<polygon fill="#4885a4" stroke="#4885a4" points="300.55,-30.98 306.5,-27.51 299.68,-26.52 300.55,-30.98"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="272.56" y="-39.38" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">语料补充</text>
+</g>
+</g>
+</svg>
+</figure><p>统一管理进口宠粮品牌资料、包装图、商品详情、直播截图与讲解片段，以及面向平台、门店和私域的渠道素材，围绕品牌、商品 SKU、包装版本、适用渠道和维护责任人组织检索，减少同品牌不同配方、新旧包装和跨渠道素材误用。为项目五提供多模态回复依据，同时补充项目二语料，并支持项目九的商品知识培训。</p>
+<ul>
+<li><strong>统一向量检索</strong>　设计统一向量底座 rag_assets： text/image/video 三模态共用一张表（pgvector 1024 维 + HNSW vector_cosine_ops），一条 SQL 跨模态召回；核心理念是不向量化媒体本身，而向量化其「检索文本」 retrieval_text （" 这张图 / 视频能回答什么问题 "），与用户文本提问天然对齐。</li>
+<li><strong>人工入库</strong>　实现人工即时命中（manual）路线：图片 / 视频上传时人工维护标题 / 描述 / 标签 / 分类，补充商品 SKU、包装版本和渠道标识，拼接为 retrieval_text 经 text-embedding-v3 入库即可被命中；隐私红线为命中返回打码版 TOS URL。</li>
+<li><strong>离线增强</strong>　实现离线机器增强（enriched）路线：在同一行上用 OCR （RapidOCR） + VLM （qwen-vl） 补图片文字与看图描述、用 ASR + LLM 摘要补视频口播，人工内容在前、机器内容追加，重写 retrieval_text 并重新 embedding，召回相似度从 ~0.38 提升至 ~0.71；按 (source_table, source_id) UPSERT 幂等可反复回扫。</li>
+<li><strong>视频定位与混排</strong>　设计长视频按 ASR 时间戳分段为多条 rag_assets， media_url 携带 #t= 秒数，命中后前端播放器直接跳转到精彩片段；统一应答按「文字必发、图≤ 3、视频≤ 1 」混排，阈值递增（text 0.35 &lt; image 0.40 &lt; video 0.42）。</li>
+</ul>
+</div></div><footer><span>返回项目关系总览</span><span>11</span></footer></section>
+<section class="sheet project-page project-8"><header><b>刘伟臣</b><span>项目八</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>08</b><span>项目八</span></div><h2 class="project-title">宠物商品直播智能切片与音视频处理 Agent</h2><div class="diagram-caption">项目流程图</div><figure class="diagram live_clips" data-diagram="live_clips"><svg width="415pt" height="134pt" viewBox="0.00 0.00 415.00 134.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 118.52)">
+<title>live_clips</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-118.52 399.4,-118.52 399.4,15.84 -15.84,15.84"></polygon>
+<!-- p08 -->
+<g id="node1" class="node focus">
+<title>p08</title>
+<polygon fill="#34546a" stroke="#34546a" points="71.1,-52.68 0,-52.68 0,-13.32 71.1,-13.32 71.1,-52.68"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="35.55" y="-36.3" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">08 直播切片</text>
+<text xml:space="preserve" text-anchor="middle" x="35.55" y="-23.1" font-family="Microsoft YaHei" font-size="10.39347301340102" fill="#ffffff">商品介绍视频</text>
+</g>
+<!-- p07 -->
+<g id="node2" class="node">
+<title>p07</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="252.96,-102.68 159.86,-102.68 159.86,-63.32 252.96,-63.32 252.96,-102.68"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="206.41" y="-86.3" font-family="Microsoft YaHei" font-size="9.965067505304702" fill="#2d3e4c">07 知识与素材中心</text>
+<text xml:space="preserve" text-anchor="middle" x="206.41" y="-73.1" font-family="Microsoft YaHei" font-size="10.543806768027586" fill="#2d3e4c">关联商品与维护人</text>
+</g>
+<!-- p08&#45;&gt;p07 -->
+<g id="edge1" class="edge">
+<title>p08-&gt;p07</title>
+<path fill="none" stroke="#3a6580" d="M71.54,-43.36C94.75,-50.23 125.66,-59.39 151.93,-67.16"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="151.23,-69.33 158.11,-68.99 152.52,-64.97 151.23,-69.33"></polygon>
+</g>
+<!-- p02 -->
+<g id="node4" class="node">
+<title>p02</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="240.58,-36 172.23,-36 172.23,0 240.58,0 240.58,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="206.41" y="-14.7" font-family="Microsoft YaHei" font-size="10.893748644340315" fill="#2d3e4c">02 数据中台</text>
+</g>
+<!-- p08&#45;&gt;p02 -->
+<g id="edge3" class="edge feedback">
+<title>p08-&gt;p02</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M71.54,-29.89C98.47,-27.5 135.76,-24.19 164.15,-21.67"></path>
+<polygon fill="#4885a4" stroke="#4885a4" points="164.12,-23.95 170.4,-21.11 163.72,-19.42 164.12,-23.95"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="115.48" y="-30.42" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">ASR 转写回流</text>
+</g>
+<!-- p05 -->
+<g id="node3" class="node">
+<title>p05</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="383.56,-102.68 295.96,-102.68 295.96,-63.32 383.56,-63.32 383.56,-102.68"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="339.76" y="-86.3" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">05 商品咨询</text>
+<text xml:space="preserve" text-anchor="middle" x="339.76" y="-73.1" font-family="Microsoft YaHei" font-size="9.785962970855023" fill="#2d3e4c">调用图文视频素材</text>
+</g>
+<!-- p07&#45;&gt;p05 -->
+<g id="edge2" class="edge">
+<title>p07-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M253.35,-83C264.53,-83 276.55,-83 287.94,-83"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="287.7,-85.28 294.2,-83 287.7,-80.73 287.7,-85.28"></polygon>
+</g>
+</g>
+</svg>
+</figure><p>面向宠粮与宠物用品的直播素材复用，从回放中定位配方成分、适用对象、包装规格和团购活动等讲解片段，生成切片标题与文案，供导购和分销客户查找使用。切片按商品编号关联项目七素材中心，ASR 转写回流项目二留存，减少运营逐段查视频的工作量。</p>
+<ul>
+<li><strong>切片流水线</strong>　设计「视频 → AI 找精彩片段 → 输出短视频切片」端到端 Agent，三层架构： React 19 + FFmpeg.wasm 前端、 FastAPI + SQLAlchemy 2.0 后端、 Groq Whisper + DeepSeek 外部 AI。</li>
+<li><strong>浏览器提取音频</strong>　关键设计浏览器内 FFmpeg.wasm 提音频：用 WORKERFS 零拷贝挂载源文件，转码为 16kHz/ 单声道 /64kbps MP3，把 2.5GB 视频压到 ~30MB 再上传，上传体积降低 99%，用户等待从分钟级降到秒级。</li>
+<li><strong>任务队列</strong>　用 PostgreSQL 构建任务队列， API 写入 pending 秒回， Task Runner 后台协程每秒抢占一条串行执行 Pipeline，进程崩溃时启动自动重置「进行中」任务回 pending，实现零云依赖 + 崩溃可恢复。</li>
+<li><strong>进度与时间轴</strong>　构建可观测 Pipeline （音频准备 → ASR → LLM 分析 → 切片 → 入库）：进度统一写库 + SSE 每秒读库推送，进度源唯一、断线可续、多端一致；长音频用 ffmpeg -c copy 按 25 分钟无损分段串行转录，时间戳加 offset 还原绝对时间轴。</li>
+<li><strong>长视频分析</strong>　LLM 分析做按 ~6000 token 分批 + 双向重叠去重（重叠 &gt;30% 取高分项），支撑 6 小时长视频不爆上下文；内置直播 / 面试 / 讲座场景化 Prompt，按场景切换切片时长与去重阈值；输出爆款分、推荐文案，并支持按需生成抖音风格标题与剪辑思路。</li>
+<li><strong>批量导出</strong>　导出阶段二次复用 FFmpeg.wasm 在浏览器内按 AI 时间段批量裁切打包 ZIP，后端不碰重型转码； ASR 转写结果回写项目二（AI 数据中台）留存，为后续内容分析与项目十（微调训练）备用。</li>
+</ul>
+<h4>进度与时间轴</h4>
+<figure class="diagram live_clip_pipeline" data-diagram="live_clip_pipeline"><svg width="423pt" height="62pt" viewBox="0.00 0.00 423.00 62.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 48.96)">
+<title>live_clip_pipeline</title>
+<polygon fill="#ffffff" stroke="none" points="-12.96,12.96 -12.96,-48.96 409.63,-48.96 409.63,12.96 -12.96,12.96"></polygon>
+<!-- s1 -->
+<g id="node1" class="node">
+<title>s1</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="54.6,-36 0,-36 0,0 54.6,0 54.6,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="27.3" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">音频准备</text>
+</g>
+<!-- s2 -->
+<g id="node2" class="node">
+<title>s2</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="137.6,-36 83.6,-36 83.6,0 137.6,0 137.6,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="110.6" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">ASR</text>
+</g>
+<!-- s1&#45;&gt;s2 -->
+<g id="edge1" class="edge">
+<title>s1-&gt;s2</title>
+<path fill="none" stroke="#3a6580" d="M54.92,-18C61.44,-18 68.52,-18 75.34,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="75.18,-20.28 81.68,-18 75.18,-15.73 75.18,-20.28"></polygon>
+</g>
+<!-- s3 -->
+<g id="node3" class="node focus">
+<title>s3</title>
+<polygon fill="#34546a" stroke="#34546a" points="230.67,-36 166.6,-36 166.6,0 230.67,0 230.67,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="198.63" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">LLM 分析</text>
+</g>
+<!-- s2&#45;&gt;s3 -->
+<g id="edge2" class="edge">
+<title>s2-&gt;s3</title>
+<path fill="none" stroke="#3a6580" d="M137.88,-18C144.49,-18 151.71,-18 158.79,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="158.36,-20.28 164.86,-18 158.36,-15.73 158.36,-20.28"></polygon>
+</g>
+<!-- s4 -->
+<g id="node4" class="node">
+<title>s4</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="313.67,-36 259.67,-36 259.67,0 313.67,0 313.67,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="286.67" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">切片</text>
+</g>
+<!-- s3&#45;&gt;s4 -->
+<g id="edge3" class="edge">
+<title>s3-&gt;s4</title>
+<path fill="none" stroke="#3a6580" d="M230.7,-18C237.41,-18 244.54,-18 251.37,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="251.18,-20.28 257.68,-18 251.18,-15.73 251.18,-20.28"></polygon>
+</g>
+<!-- s5 -->
+<g id="node5" class="node">
+<title>s5</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="396.67,-36 342.67,-36 342.67,0 396.67,0 396.67,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="369.67" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">入库</text>
+</g>
+<!-- s4&#45;&gt;s5 -->
+<g id="edge4" class="edge">
+<title>s4-&gt;s5</title>
+<path fill="none" stroke="#3a6580" d="M313.74,-18C320.33,-18 327.49,-18 334.41,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="334.35,-20.28 340.85,-18 334.35,-15.73 334.35,-20.28"></polygon>
+</g>
+</g>
+</svg>
+</figure></div></div><footer><span>返回项目关系总览</span><span>12</span></footer></section>
+<section class="sheet project-page project-9"><header><b>刘伟臣</b><span>项目九</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>09</b><span>项目九</span></div><h2 class="project-title">宠粮知识与分销销售考核 Agent</h2><div class="diagram-caption">项目流程图</div><figure class="diagram sales_training" data-diagram="sales_training"><svg width="480pt" height="73pt" viewBox="0.00 0.00 480.00 73.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 57.12)">
+<title>sales_training</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-57.12 463.86,-57.12 463.86,15.84 -15.84,15.84"></polygon>
+<!-- p02 -->
+<g id="node1" class="node">
+<title>p02</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="87.6,-39.36 0,-39.36 0,0 87.6,0 87.6,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="43.8" y="-22.98" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">02 数据中台</text>
+<text xml:space="preserve" text-anchor="middle" x="43.8" y="-9.78" font-family="Microsoft YaHei" font-size="9.89587436795226" fill="#2d3e4c">审核后的知识资产</text>
+</g>
+<!-- p09 -->
+<g id="node2" class="node focus">
+<title>p09</title>
+<polygon fill="#34546a" stroke="#34546a" points="295.42,-39.36 199.57,-39.36 199.57,0 295.42,0 295.42,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="247.5" y="-22.98" font-family="Microsoft YaHei" font-size="10.320217750377736" fill="#ffffff">09 导购培训与考核</text>
+<text xml:space="preserve" text-anchor="middle" x="247.5" y="-9.78" font-family="Microsoft YaHei" font-size="9.639824001002177" fill="#ffffff">场景出题与自动评分</text>
+</g>
+<!-- p02&#45;&gt;p09 -->
+<g id="edge1" class="edge">
+<title>p02-&gt;p09</title>
+<path fill="none" stroke="#3a6580" d="M88.07,-19.68C118.4,-19.68 159.17,-19.68 191.76,-19.68"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="191.42,-21.96 197.92,-19.68 191.42,-17.41 191.42,-21.96"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="143.59" y="-33.18" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">knowledge_articles</text>
+<text xml:space="preserve" text-anchor="middle" x="143.59" y="-22.38" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">knowledge_chunks</text>
+</g>
+<!-- hires -->
+<g id="node3" class="node">
+<title>hires</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="448.02,-39.36 338.42,-39.36 338.42,0 448.02,0 448.02,-39.36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="393.22" y="-22.98" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">新入职导购</text>
+<text xml:space="preserve" text-anchor="middle" x="393.22" y="-9.78" font-family="Microsoft YaHei" font-size="10.390513585029991" fill="#2d3e4c">培训 · 考核 · 人工复核</text>
+</g>
+<!-- p09&#45;&gt;hires -->
+<g id="edge2" class="edge">
+<title>p09-&gt;hires</title>
+<path fill="none" stroke="#3a6580" d="M295.56,-19.68C306.6,-19.68 318.53,-19.68 330.12,-19.68"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="330.06,-21.96 336.56,-19.68 330.06,-17.41 330.06,-21.96"></polygon>
+</g>
+</g>
+</svg>
+</figure><p>面向新入职导购与分销销售，围绕宠粮配方解释、批次与防伪查询、门店拿货、渠道价格权限及售后沟通开展场景考核，帮助统一商品知识和应答口径。</p>
+<ul>
+<li><strong>分级出题</strong>　实现 LLM 自动出题：直接消费项目二（AI 数据中台）产出的 knowledge_articles/knowledge_chunks，按场景分类 + 置信度取素材，以「资深考官」角色（temperature 0.7）按简单 / 中等 / 困难生成宠粮成分、喂食量、批次保质期、门店拿货与私域团购等开放式场景题与参考答案，替代人工出题。</li>
+<li><strong>多维评分</strong>　实现 LLM 自动评判：以「资深评审专家」角色（temperature 0.3 保稳定）从实战性、需求把握、销售策略、 话术自然度、红线检查五维度逐题打分，按「平均分 ×10 」映射百分制，支持人工二次复核校准。</li>
+<li><strong>知识库扩展</strong>　针对知识库膨胀到十万级的演进，设计 RAG 出题方案：模糊请求先由 LLM 规划主题 → 多轮向量检索 （pgvector/Milvus）→ MMR 去重保多样性，解决固定 top-30 导致题目重复、长尾素材浪费的问题。</li>
+</ul>
+</div></div><footer><span>返回项目关系总览</span><span>13</span></footer></section>
+<section class="sheet project-page project-10"><header><b>刘伟臣</b><span>项目十</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>10</b><span>项目十</span></div><h2 class="project-title">基于宠物导购对话的专属模型微调工程</h2><div class="diagram-caption">项目流程图</div><figure class="diagram fine_tuning" data-diagram="fine_tuning"><svg width="418pt" height="103pt" viewBox="0.00 0.00 418.00 103.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 87.52)">
+<title>fine_tuning</title>
+<polygon fill="#ffffff" stroke="none" points="-15.84,15.84 -15.84,-87.52 402.64,-87.52 402.64,15.84 -15.84,15.84"></polygon>
+<!-- p02 -->
+<g id="node1" class="node">
+<title>p02</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="68.35,-36 0,-36 0,0 68.35,0 68.35,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="34.18" y="-14.7" font-family="Microsoft YaHei" font-size="10.97433165716458" fill="#2d3e4c">02 数据中台</text>
+</g>
+<!-- p10 -->
+<g id="node2" class="node focus">
+<title>p10</title>
+<polygon fill="#34546a" stroke="#34546a" points="235.95,-71.68 137.35,-71.68 137.35,-32.32 235.95,-32.32 235.95,-71.68"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="186.65" y="-55.3" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">10 专属模型微调</text>
+<text xml:space="preserve" text-anchor="middle" x="186.65" y="-42.1" font-family="Microsoft YaHei" font-size="10.153586093169515" fill="#ffffff">本地验证 · 云端训练</text>
+</g>
+<!-- p02&#45;&gt;p10 -->
+<g id="edge1" class="edge">
+<title>p02-&gt;p10</title>
+<path fill="none" stroke="#3a6580" d="M68.57,-25.55C86.38,-29.57 108.78,-34.63 129.21,-39.25"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="128.61,-41.44 135.45,-40.66 129.61,-37.01 128.61,-41.44"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="102.85" y="-49.52" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">审核后的</text>
+<text xml:space="preserve" text-anchor="middle" x="102.85" y="-38.72" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">训练语料</text>
+</g>
+<!-- p05 -->
+<g id="node3" class="node">
+<title>p05</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="386.8,-36 318.45,-36 318.45,0 386.8,0 386.8,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="352.62" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">05 商品咨询</text>
+</g>
+<!-- p02&#45;&gt;p05 -->
+<g id="edge3" class="edge">
+<title>p02-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M68.63,-14.79C98.43,-11.93 137.35,-8.2 137.35,-8.2 137.35,-8.2 235.95,-8.2 235.95,-8.2 235.95,-8.2 277.14,-11.69 310.36,-14.5"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="309.99,-16.76 316.66,-15.04 310.37,-12.22 309.99,-16.76"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="186.65" y="-10.9" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">RAG 知识独立供给</text>
+</g>
+<!-- p10&#45;&gt;p05 -->
+<g id="edge2" class="edge">
+<title>p10-&gt;p05</title>
+<path fill="none" stroke="#3a6580" d="M236.4,-41.89C259.97,-37.01 287.93,-31.21 310.41,-26.54"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="310.74,-28.8 316.64,-25.25 309.81,-24.35 310.74,-28.8"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="277.2" y="-39.74" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">接入微调模型</text>
+</g>
+</g>
+</svg>
+</figure><p>为使项目五的应答适应门店分销与私域零售两类沟通场景，基于项目二经审核的 SFT/DPO 对话数据微调豆包模型，再接回客服链路。微调学习需求澄清、商品解释和人工衔接的话术风格；宠粮成分、批次保质期和防伪等事实由 RAG 提供，渠道价格依授权业务数据确认。</p>
+<ul>
+<li><strong>训练与检索数据分流</strong>　微调语料直接来自项目二（AI 数据中台）：消费中台 approved 的 ShareGPT/OpenAI 格式数据，并将对话分流为两套—— SFT 数据（保留多轮上下文学销售话术风格）与 RAG 知识库数据（提炼商品成分、适用对象、批次说明和售后规则等结构化知识），践行 " 微调管风格、 RAG 管知识 " 的职责分离，知识更新只改知识库无需重训。</li>
+<li><strong>本地验证与云端训练</strong>　采用「本地小模型验证 + 云端大模型训练」两阶段策略：本地 LLaMA-Factory + Qwen2.5-3B-Instruct 做 QLoRA （rank=64, alpha=128, lr=2e-4），单卡 RTX 4090 约 40 分钟一轮快速验证数据质量；通过后上传火山引擎方舟对豆包 1.5 做生产级 LoRA （rank=32, lr=1e-5），按模型规模等比缩放超参，风格一致性人工盲评从 2.1 提升至 4.3 （5 分制）。</li>
+<li><strong>偏好对齐</strong>　规划 SFT → DPO 两阶段训练路径： SFT 解决 " 从不会到会说 " 的风格模仿； DPO 对同一问题采样多条回复，由销售主管标注 chosen/rejected 偏好对训练优劣区分，解决 " 会说但说不好 "；选 DPO 而非 RLHF 是因其跳过奖励模型训练，在偏好数据有限（几百条）时更稳定、成本更低。</li>
+<li><strong>检索与重排</strong>　构建 Embedding → 向量检索 → Rerank 三阶段 RAG Pipeline：火山引擎 Embedding 向量化 + 向量检索 top-20 粗召回，引入 Cross-Encoder 精排取 top-5，解决双编码器在语义相近文档上区分度不足问题，知识命中率从 72% 提升至 89%。</li>
+<li><strong>语音客服接入</strong>　微调后的模型作为 LLM 层接入项目五 RTC 实时语音链路（客户语音 → ASR → RAG → 微调 LLM → TTS → 语音回复），通过微调缩短 system prompt 降低 TTFT，在实时对话场景下保障体验，完成 " 数据中台 → 微调 → 客服 " 的回路闭合。</li>
+</ul>
+<h4>语音客服接入</h4>
+<figure class="diagram rtc_customer_service" data-diagram="rtc_customer_service"><svg width="506pt" height="62pt" viewBox="0.00 0.00 506.00 62.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 48.96)">
+<title>rtc_customer_service</title>
+<polygon fill="#ffffff" stroke="none" points="-12.96,12.96 -12.96,-48.96 493.23,-48.96 493.23,12.96 -12.96,12.96"></polygon>
+<!-- s1 -->
+<g id="node1" class="node">
+<title>s1</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="54.6,-36 0,-36 0,0 54.6,0 54.6,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="27.3" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">客户语音</text>
+</g>
+<!-- s2 -->
+<g id="node2" class="node">
+<title>s2</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="137.6,-36 83.6,-36 83.6,0 137.6,0 137.6,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="110.6" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">ASR</text>
+</g>
+<!-- s1&#45;&gt;s2 -->
+<g id="edge1" class="edge">
+<title>s1-&gt;s2</title>
+<path fill="none" stroke="#3a6580" d="M54.92,-18C61.44,-18 68.52,-18 75.34,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="75.18,-20.28 81.68,-18 75.18,-15.73 75.18,-20.28"></polygon>
+</g>
+<!-- s3 -->
+<g id="node3" class="node">
+<title>s3</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="220.6,-36 166.6,-36 166.6,0 220.6,0 220.6,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="193.6" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">RAG</text>
+</g>
+<!-- s2&#45;&gt;s3 -->
+<g id="edge2" class="edge">
+<title>s2-&gt;s3</title>
+<path fill="none" stroke="#3a6580" d="M137.67,-18C144.26,-18 151.42,-18 158.34,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="158.28,-20.28 164.78,-18 158.28,-15.73 158.28,-20.28"></polygon>
+</g>
+<!-- s4 -->
+<g id="node4" class="node focus">
+<title>s4</title>
+<polygon fill="#34546a" stroke="#34546a" points="313.67,-36 249.6,-36 249.6,0 313.67,0 313.67,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="281.63" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#ffffff">微调 LLM</text>
+</g>
+<!-- s3&#45;&gt;s4 -->
+<g id="edge3" class="edge">
+<title>s3-&gt;s4</title>
+<path fill="none" stroke="#3a6580" d="M220.88,-18C227.49,-18 234.71,-18 241.79,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="241.36,-20.28 247.86,-18 241.36,-15.73 241.36,-20.28"></polygon>
+</g>
+<!-- s5 -->
+<g id="node5" class="node">
+<title>s5</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="396.67,-36 342.67,-36 342.67,0 396.67,0 396.67,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="369.67" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">TTS</text>
+</g>
+<!-- s4&#45;&gt;s5 -->
+<g id="edge4" class="edge">
+<title>s4-&gt;s5</title>
+<path fill="none" stroke="#3a6580" d="M313.7,-18C320.41,-18 327.54,-18 334.37,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="334.18,-20.28 340.68,-18 334.18,-15.73 334.18,-20.28"></polygon>
+</g>
+<!-- s6 -->
+<g id="node6" class="node">
+<title>s6</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="480.27,-36 425.67,-36 425.67,0 480.27,0 480.27,-36"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="452.97" y="-14.7" font-family="Microsoft YaHei" font-size="11.00" fill="#2d3e4c">语音回复</text>
+</g>
+<!-- s5&#45;&gt;s6 -->
+<g id="edge5" class="edge">
+<title>s5-&gt;s6</title>
+<path fill="none" stroke="#3a6580" d="M396.84,-18C403.38,-18 410.49,-18 417.37,-18"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="417.28,-20.28 423.78,-18 417.28,-15.73 417.28,-20.28"></polygon>
+</g>
+</g>
+</svg>
+</figure></div></div><footer><span>返回项目关系总览</span><span>14</span></footer></section>
+<section class="sheet project-page project-11"><header><b>刘伟臣</b><span>项目十一</span></header><div class="inner" style="--scale: 1;"><div class="fit-content"><div class="project-kicker"><b>11</b><span>项目十一</span></div><h2 class="project-title">宠物电商 Agent 全链路安全与风控架构方案</h2><p>面向商品咨询、分销导购与售后 Agent，独立设计覆盖身份入口、上下文检索、模型决策、工具执行及运行审计的纵深防御方案。项目四聚焦共享治理网关与研发效能，本方案聚焦用户、店铺、订单和业务动作的安全边界，控制越权访问、数据串租、间接注入、商业承诺失控与运行时风险。</p>
+<div class="diagram-caption">项目流程图</div><figure class="diagram agent_security" data-diagram="agent_security"><svg width="650pt" height="98pt" viewBox="0.00 0.00 650.00 98.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 84.92)">
+<title>agent_security</title>
+<polygon fill="#ffffff" stroke="none" points="-12.96,12.96 -12.96,-84.92 636.76,-84.92 636.76,12.96 -12.96,12.96"></polygon>
+<!-- ingress -->
+<g id="node1" class="node">
+<title>ingress</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="54,-36.96 0,-36.96 0,0 54,0 54,-36.96"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="27" y="-21.48" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">身份验签</text>
+<text xml:space="preserve" text-anchor="middle" x="27" y="-9.48" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">入口限流</text>
+</g>
+<!-- context -->
+<g id="node2" class="node">
+<title>context</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="159.1,-71.96 85,-71.96 85,-35 159.1,-35 159.1,-71.96"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="122.05" y="-56.48" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">租户隔离</text>
+<text xml:space="preserve" text-anchor="middle" x="122.05" y="-44.48" font-family="Microsoft YaHei" font-size="9.128288130684135" fill="#2d3e4c">不可信数据清洗</text>
+</g>
+<!-- ingress&#45;&gt;context -->
+<g id="edge1" class="edge">
+<title>ingress-&gt;context</title>
+<path fill="none" stroke="#3a6580" d="M54.42,-28.42C61.66,-31.14 69.7,-34.17 77.62,-37.15"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="76.54,-39.17 83.42,-39.33 78.14,-34.91 76.54,-39.17"></polygon>
+</g>
+<!-- decision -->
+<g id="node3" class="node">
+<title>decision</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="259.48,-71.96 190.1,-71.96 190.1,-35 259.48,-35 259.48,-71.96"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="224.79" y="-56.48" font-family="Microsoft YaHei" font-size="9.349458860498386" fill="#2d3e4c">阶段/角色策略</text>
+<text xml:space="preserve" text-anchor="middle" x="224.79" y="-44.48" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">风险联动</text>
+</g>
+<!-- context&#45;&gt;decision -->
+<g id="edge2" class="edge">
+<title>context-&gt;decision</title>
+<path fill="none" stroke="#3a6580" d="M159.42,-53.48C166.7,-53.48 174.41,-53.48 181.87,-53.48"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="181.81,-55.76 188.31,-53.48 181.81,-51.21 181.81,-55.76"></polygon>
+</g>
+<!-- tools -->
+<g id="node4" class="node focus">
+<title>tools</title>
+<polygon fill="#34546a" stroke="#34546a" points="421.1,-71.96 336.73,-71.96 336.73,-35 421.1,-35 421.1,-71.96"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="378.91" y="-56.48" font-family="Microsoft YaHei" font-size="10.00" fill="#ffffff">Tool/MCP 网关</text>
+<text xml:space="preserve" text-anchor="middle" x="378.91" y="-44.48" font-family="Microsoft YaHei" font-size="9.97224201124725" fill="#ffffff">业务校验与 HITL</text>
+</g>
+<!-- decision&#45;&gt;tools -->
+<g id="edge3" class="edge">
+<title>decision-&gt;tools</title>
+<path fill="none" stroke="#3a6580" d="M259.93,-53.48C280.15,-53.48 306.11,-53.48 328.53,-53.48"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="328.29,-55.76 334.79,-53.48 328.29,-51.21 328.29,-55.76"></polygon>
+</g>
+<!-- runtime -->
+<g id="node5" class="node">
+<title>runtime</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="526.2,-71.96 452.1,-71.96 452.1,-35 526.2,-35 526.2,-71.96"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="489.15" y="-56.48" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">执行沙箱</text>
+<text xml:space="preserve" text-anchor="middle" x="489.15" y="-44.48" font-family="Microsoft YaHei" font-size="9.128288130684135" fill="#2d3e4c">熔断与状态恢复</text>
+</g>
+<!-- tools&#45;&gt;runtime -->
+<g id="edge4" class="edge">
+<title>tools-&gt;runtime</title>
+<path fill="none" stroke="#3a6580" d="M421.45,-53.48C428.8,-53.48 436.49,-53.48 443.91,-53.48"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="443.83,-55.76 450.33,-53.48 443.83,-51.21 443.83,-55.76"></polygon>
+</g>
+<!-- audit -->
+<g id="node6" class="node">
+<title>audit</title>
+<polygon fill="#ffffff" stroke="#bfd8e2" points="623.8,-36.96 557.2,-36.96 557.2,0 623.8,0 623.8,-36.96"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="590.5" y="-21.48" font-family="Microsoft YaHei" font-size="10.00" fill="#2d3e4c">Trace 审计</text>
+<text xml:space="preserve" text-anchor="middle" x="590.5" y="-9.48" font-family="Microsoft YaHei" font-size="9.546878458899773" fill="#2d3e4c">安全回归评测</text>
+</g>
+<!-- runtime&#45;&gt;audit -->
+<g id="edge5" class="edge">
+<title>runtime-&gt;audit</title>
+<path fill="none" stroke="#3a6580" d="M526.58,-40.65C534.05,-38.01 541.96,-35.23 549.55,-32.55"></path>
+<polygon fill="#3a6580" stroke="#3a6580" points="550.21,-34.73 555.59,-30.43 548.7,-30.44 550.21,-34.73"></polygon>
+</g>
+<!-- audit&#45;&gt;ingress -->
+<g id="edge6" class="edge">
+<title>audit-&gt;ingress</title>
+<path fill="none" stroke="#4885a4" stroke-dasharray="5,2" d="M556.95,-12.55C537.61,-9.53 512.56,-6.48 490.15,-6.48 121.05,-6.48 121.05,-6.48 121.05,-6.48 101.42,-6.48 79.64,-9.14 62.1,-11.96"></path>
+<polygon fill="#4885a4" stroke="#4885a4" points="61.88,-9.68 55.85,-13 62.63,-14.17 61.88,-9.68"></polygon>
+<text xml:space="preserve" text-anchor="middle" x="298.1" y="-9.18" font-family="Microsoft YaHei" font-size="9.00" fill="#34546a">策略与用例回流</text>
+</g>
+</g>
+</svg>
+</figure><ol>
+<li><strong>可信上下文与链路追踪</strong>　网关验签后将 <code>user_id</code>、<code>role</code>、<code>tenant_id/shop_id</code> 写入受控运行时 State，不采信请求体自述或模型抽取的身份；生成全局 <code>trace_id</code> 串联检索、工具调用、风控决策与审计记录，并沉淀越权、注入和异常操作的安全回归用例。</li>
+<li><strong>多级限流与循环熔断</strong>　接入层按用户、IP、会话实施频控，限制输入长度并执行安全护栏；运行时设置 <code>MAX_STEPS</code>、单轮 Token 预算、超时及同工具重试上限，超限后停止循环并进入排队或转人工等兜底路径。</li>
+<li><strong>检索隔离与脏数据清洗</strong>　向量记忆和知识检索底层强制注入 <code>tenant_id/user_id</code> 过滤，按角色执行字段白名单裁剪；对商品评论、外部文本及 OCR 内容清洗伪造分隔符并标记为不可信数据，与系统策略分层传入模型。</li>
+<li><strong>状态机阶段裁剪与风险联动</strong>　依据当前角色和状态机阶段动态过滤可用 Tool/Skill Schema，限制非法状态跃迁；结合会话风险标签收紧权限、切换安全回复、降级或终止会话。</li>
+<li><strong>统一 Tool/MCP 网关与 HITL 挂起</strong>　所有 Tool/MCP 调用统一经过网关，执行 RBAC、资源归属、金额上限、订单状态及幂等校验；退款、地址变更等高风险操作触发状态机 <code>interrupt</code>，经人工审批后恢复执行。</li>
+<li><strong>隔离沙箱与 Checkpointer 回滚</strong>　代码/脚本在限制 CPU、内存、执行时长和出网白名单的沙箱中运行；通过 Checkpointer 保存关键状态，异常时中断并恢复至合法快照，写操作另以幂等和补偿机制保障业务一致性。</li>
+</ol>
+</div></div><footer><span>返回项目关系总览</span><span>15</span></footer></section></body></html>
