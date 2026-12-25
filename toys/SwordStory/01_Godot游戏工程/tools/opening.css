@@ -1,0 +1,30 @@
+#status {background:transparent!important}
+#status-progress {display:none!important}
+#status-notice {position:fixed!important;z-index:31}
+#ss-opening {z-index:20;position:fixed;inset:0;pointer-events:none;background:#17162b;font:14px system-ui;color:#fff0cd}
+#ss-opening canvas {width:100%;height:100%;image-rendering:pixelated}
+#ss-start {position:absolute;inset:var(--st) var(--sr) var(--sb) var(--sl);display:flex;align-items:center;justify-content:space-between;flex-direction:column;padding:clamp(0px,calc(11vh - var(--st)),14vh) 0 clamp(0px,calc(8vh - var(--sb)),10vh)}
+#ss-opening .ss-brand{text-align:center;filter:drop-shadow(0 4px 0 #17122b)}
+#ss-opening .ss-title {
+  font:1000 clamp(25px,min(13vw,9vh),82px)/1.16 "STKaiti","KaiTi","STZhongsong","SimSun",serif;letter-spacing:4px;
+  background:linear-gradient(#fff5c4 20%,#ffd164 52%,#ffab40 73%,#ffdd83 78%);color:transparent;
+  background-clip:text;-webkit-background-clip:text;filter:drop-shadow(2px 0 #581c21) drop-shadow(-2px 0 #581c21) drop-shadow(0 2px #862f20)
+}
+#ss-opening .ss-gem {display:flex;align-items:center;justify-content:center;gap:12px;color:#ffea9d;line-height:17px;font-size:12px}
+#ss-opening .ss-gem i {background:linear-gradient(90deg,transparent,#ffc563 70%,#ffdf88);width:88px;height:2px}
+#ss-opening .ss-gem i:last-child{transform:scaleX(-1)}
+#ss-opening .ss-loading{width:min(81%,440px);color:#ffe3a0;letter-spacing:1px}
+#ss-opening .ss-blade{height:11px;position:relative;margin:0 10px 13px 35px}
+#ss-opening .ss-metal{position:absolute;inset:0 -10px 0 0;display:block;background:#525774;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,0 100%)}
+#ss-opening .ss-fill{display:block;position:relative;height:100%;width:var(--ember,0%);background:linear-gradient(#fff8b8 0 30%,#ffbe40 30% 63%,#f16729 63%)}
+#ss-opening.ss-loaded .ss-fill{width:100%}
+#ss-opening .ss-blade em{position:absolute;bottom:-7px;left:-5px;width:6px;height:25px;background:#ffbf58;box-shadow:-2px 0 #bf662e}
+#ss-opening .ss-blade i{position:absolute;height:7px;width:29px;left:-33px;top:2px;background:repeating-linear-gradient(110deg,#e59646 0 3px,#9c4324 3px 6px);border-left:4px solid #ffc663}
+#ss-opening .ss-blade b{height:13px;width:3px;position:absolute;right:0;top:-1px;background:#fffae2;box-shadow:0 0 10px #ffce5d}
+#ss-opening.ss-loaded .ss-blade b{display:none}
+#ss-opening .ss-status{display:flex;justify-content:space-between;align-items:center;text-shadow:0 1px 2px #160a18;font-size:13px}
+
+@media (max-height:460px) {
+  #ss-opening .ss-blade {margin-bottom:6px}
+  #ss-opening .ss-gem {display:none}
+}

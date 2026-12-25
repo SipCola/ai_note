@@ -1,0 +1,22 @@
+:root{--st:8px;--sr:8px;--sb:8px;--sl:8px}
+.ssBox[hidden]{display:none!important}
+.ssBox{position:fixed;inset:var(--st) var(--sr) var(--sb) var(--sl);z-index:10000;box-sizing:border-box;margin:auto;width:min(510px,calc(100% - var(--sl) - var(--sr)));max-height:calc(100% - var(--st) - var(--sb));color:#eef4ff;background:linear-gradient(160deg,#20365a,#10182d 65%);border:2px solid #edbb69;border-radius:14px;font:16px/1.5 system-ui,sans-serif;box-shadow:0 0 0 100vmax #060c1ce6,0 16px 44px #0009;display:flex;flex-direction:column;padding:16px;gap:8px;text-align:left;touch-action:pan-y;user-select:none}
+.ssBox:before{content:"";position:fixed;inset:0;z-index:-1}
+.ssBody{display:flex;flex:1 1 auto;min-height:0;flex-direction:column;gap:10px;overflow-y:auto;overscroll-behavior:contain}
+.ssBody>*{flex-shrink:0}
+.ssRow{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:6px 0;border-bottom:1px solid #41516c}
+.ssLine{flex:1;min-width:0;overflow-wrap:anywhere;color:#d6e4fa;font-size:15px}
+.ssNotice{color:#70efc2;font-size:14px;overflow-wrap:anywhere}
+.ssBox strong{color:#ffd48c;font-size:19px}
+.ssBox section{display:grid;gap:9px;background:#1c2a46;border:1px solid #465878;border-radius:10px;padding:13px}
+.ssBox button,.ssBox summary{background:#2a4063;border:1px solid #597099;border-radius:7px;color:#eff4ff;font:600 15px system-ui;cursor:pointer;min-height:43px;padding:8px 12px;flex-shrink:0}
+.ssBox summary{box-sizing:border-box;font-size:14px;color:#adc3e3;background:transparent}
+.ssBox details[open] {display:grid;gap:7px}
+.ssBox details button {display:block;width:100%;margin-top:6px}
+.ssBox button:hover{border-color:#70efc2}
+.ssBox button:disabled{opacity:.55}
+.ssBox .ssGold{background:#ffc46f;color:#352111;border-color:#ffdb99}
+.ssAvatar,.ssCover{width:36px;height:36px;object-fit:cover;border:1px solid #c49d66;border-radius:50%}
+.ssCover{width:64px;border-radius:5px}
+.ssConfirm{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;padding:16px;background:#060c1cf2;border-radius:12px}
+.ssConfirmCard{display:grid;gap:18px;width:100%;max-height:100%;overflow-y:auto;box-sizing:border-box;padding:20px;background:#1c2a46;border:1px solid #edbb69;border-radius:10px}
